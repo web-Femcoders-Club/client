@@ -67,6 +67,16 @@ const HomePage: React.FC = () => {
 
   const images = [
     {
+      src: "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-068.jpg",
+      alt: "La tarta del tercer aniversario, con el logotipo de FemCoders Club y, encima, tres figuritas de mujeres con portátiles junto a las velas encendidas",
+      title: "La tarta de nuestro tercer aniversario — 20 de noviembre de 2026",
+    },
+    {
+      src: "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-060.jpg",
+      alt: "Decenas de mujeres sonríen y levantan los brazos en la sala de AI Campus Barcelona durante la celebración del tercer aniversario de FemCoders Club",
+      title: "Tercer aniversario de FemCoders Club: Mujeres, talento e IA — AI Campus Barcelona, 20 de noviembre de 2026",
+    },
+    {
       src: "/assets/home-images/femcoders-club-premio-stem-awards-barcelona-2026.jpg",
       alt: "Tres mujeres posan en el escenario de los STEM Awards Barcelona 2026; la del centro sostiene el premio Professional Career que recibió FemCoders Club",
       title: "FemCoders Club recibe el premio STEM Ecosystem Professional Career — CosmoCaixa, 10 de noviembre de 2026",
@@ -372,6 +382,17 @@ const HomePage: React.FC = () => {
     }
   };
   const newsData: NewsItem[] = [
+    {
+      id: "34",
+      title: "Tres años de FemCoders Club: mujeres, talento e IA",
+      description:
+        "Celebramos nuestro tercer aniversario en AI Campus Barcelona, de la mano de Vonage. Si no pudiste venir, ya puedes ver las charlas de Virginia Carreras y Anna Tsolakou sobre inteligencia artificial, sesgos y carreras en tecnología.",
+      image: "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-060.jpg",
+      imageAlt: "Decenas de mujeres sonríen y levantan los brazos en la sala de AI Campus Barcelona durante la celebración del tercer aniversario de FemCoders Club",
+      date: "28 Noviembre 2026",
+      category: "Noticias",
+      link: "/noticias/tercer-aniversario-femcoders-club",
+    },
     {
       id: "33",
       title: "Construimos juntas: el piloto con Vonage",

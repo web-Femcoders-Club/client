@@ -1,5 +1,15 @@
 [
   {
+    "ruta": "/noticias/tercer-aniversario-femcoders-club",
+    "titulo": "Tercer aniversario: mujeres, talento e IA",
+    "descripcion": "Celebramos tres años de FemCoders Club en AI Campus Barcelona, con Vonage. Recupera las charlas de Virginia Carreras y Anna Tsolakou sobre mujeres, talento e IA.",
+    "imagen": "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-060.jpg",
+    "proporcion": 1.9,
+    "fecha": "2026-11-28",
+    "seccion": "noticia",
+    "tema": "FemCoders Club"
+  },
+  {
     "ruta": "/noticias/piloto-vonage-cuatro-proyectos",
     "titulo": "Construimos juntas: el piloto con Vonage",
     "descripcion": "Quince mujeres y cuatro mentoras de FemCoders Club construyen cuatro aplicaciones con las APIs de Vonage. Te presentamos los equipos antes de la demo final.",
