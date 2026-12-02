@@ -5,6 +5,52 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Noticia: Demo Day, «Construyendo con Vonage»
+
+#### Añadido
+- **Post del Demo Day** (`/noticias/demo-day-vonage-barcelona-2026`): el cierre
+  del programa piloto con Vonage, el viernes 11 de diciembre de 2026 en AI Campus
+  Barcelona. Los cuatro proyectos con su mentora, sus APIs y su repositorio,
+  agenda, inscripción en la web de AI Campus y preguntas frecuentes. Declara el
+  evento (`Event`, gratuito) y las preguntas (`FAQPage`) en JSON-LD. Las
+  participantes no se repiten: el post enlaza al del piloto, donde ya están.
+- **Imágenes del cartel de AI Campus**: cuadrada para /eventos, 1200x630 para la
+  portada y `og:image`, y 4:3 para el carrusel de la portada. Las anchas
+  prolongan los bordes del cartel, sin IA.
+
+#### Cambiado
+- **Noticias de la portada**: el Demo Day entra el primero y el post del piloto
+  sale de las cinco visibles, para que la portada no sea toda de Vonage. Sigue
+  publicado en el blog.
+
+### Demo final del piloto con Vonage: el 11 de diciembre
+
+#### Cambiado
+- **La fecha de la demo final** pasa del 4 al 11 de diciembre de 2026 en la
+  crónica del aniversario y en el post del piloto
+  (`/noticias/piloto-vonage-cuatro-proyectos`), que lleva `article:modified_time`
+  y `dateModified` para que los buscadores vean la corrección.
+
+### Noticia: tercer aniversario, «Mujeres, talento e IA»
+
+#### Añadido
+- **Post del tercer aniversario** (`/noticias/tercer-aniversario-femcoders-club`):
+  la celebración del 20 de noviembre de 2026 en AI Campus Barcelona, con Vonage,
+  las charlas de Virginia Carreras (Smart Equality) y Anna Tsolakou (Vonage), y
+  cómo fue la tarde: networking, el concurso de Vonage y la tarta. Enlaza el
+  LinkedIn de las dos ponentes y cuenta el regalo de este año, la web nueva de
+  Irina Ichim Studio. Los vídeos son
+  del canal de AI Campus Barcelona y van con `youtube-nocookie.com` y carga
+  diferida.
+- **Ponentes de /eventos**: Virginia Carreras y Anna Tsolakou, las primeras del
+  carrusel, con fotos recortadas a 3:2.
+- **Galería de la portada**: la tarta del aniversario y la foto de grupo, al
+  principio.
+
+#### Cambiado
+- **Noticias de la portada**: entra el aniversario y sale de las cinco visibles
+  el quiz de JavaScript, que sigue publicado en el blog.
+
 ### Equipo: quiénes son las fundadoras, dicho con claridad
 
 #### Cambiado
