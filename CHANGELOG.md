@@ -5,6 +5,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Demo final del piloto con Vonage: el 11 de diciembre
+
+#### Cambiado
+- **La fecha de la demo final** pasa del 4 al 11 de diciembre de 2026 en la
+  crónica del aniversario y en el post del piloto
+  (`/noticias/piloto-vonage-cuatro-proyectos`), que lleva `article:modified_time`
+  y `dateModified` para que los buscadores vean la corrección.
+
 ### Noticia: tercer aniversario, «Mujeres, talento e IA»
 
 #### Añadido

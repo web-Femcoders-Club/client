@@ -253,7 +253,7 @@ const TercerAniversarioFemCodersClub: React.FC = () => (
           . A ese reconocimiento se suma el trabajo de quince mujeres de la comunidad que están
           construyendo cuatro aplicaciones en{" "}
           <Link to="/noticias/piloto-vonage-cuatro-proyectos">nuestro programa piloto con Vonage</Link>
-          , que presentarán en la demo final del 4 de diciembre.
+          , que presentarán en la demo final del 11 de diciembre.
         </p>
         <p>
           Este año, además, la comunidad tiene una web con nuevo diseño. Detrás de ese trabajo está
