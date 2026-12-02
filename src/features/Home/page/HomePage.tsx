@@ -383,6 +383,19 @@ const HomePage: React.FC = () => {
   };
   const newsData: NewsItem[] = [
     {
+      id: "35",
+      title: "Demo Day: Construyendo con Vonage",
+      description:
+        "El viernes 11 de diciembre, en AI Campus Barcelona, los cuatro equipos de nuestro programa piloto presentan las aplicaciones que han construido con las APIs de Vonage. Entrada gratuita, con inscripción previa.",
+      // El cartel de AI Campus con los laterales prolongados a 4:3, por el
+      // recorte del carrusel.
+      image: "/assets/noticias/demo-day-vonage-barcelona-2026-home.jpg",
+      imageAlt: "Cartel del Demo Day: Construyendo con Vonage, el viernes 11 de diciembre a las 18:00 en AI Campus Barcelona, con los logotipos de FemCoders Club y Vonage",
+      date: "3 Diciembre 2026",
+      category: "Noticias",
+      link: "/noticias/demo-day-vonage-barcelona-2026",
+    },
+    {
       id: "34",
       title: "Tres años de FemCoders Club: mujeres, talento e IA",
       description:
@@ -392,18 +405,6 @@ const HomePage: React.FC = () => {
       date: "28 Noviembre 2026",
       category: "Noticias",
       link: "/noticias/tercer-aniversario-femcoders-club",
-    },
-    {
-      id: "33",
-      title: "Construimos juntas: el piloto con Vonage",
-      description:
-        "Quince mujeres y cuatro mentoras de FemCoders Club construyen cuatro aplicaciones con las APIs de Vonage. Te presentamos los equipos antes de la demo final.",
-      image: "/assets/noticias/piloto-vonage-cuatro-proyectos-home.jpg",
-      imageAlt: "Imagen creada con IA: los logotipos de FemCoders Club y Vonage sobre los cuatro proyectos del piloto: visitas de pisos sin estafas, recepcionista de voz para restaurantes, atención al cliente de una tienda de moda y averías del hogar por vídeo",
-      aiGenerated: true,
-      date: "22 Noviembre 2026",
-      category: "Noticias",
-      link: "/noticias/piloto-vonage-cuatro-proyectos",
     },
     {
       id: "31",
@@ -442,6 +443,20 @@ const HomePage: React.FC = () => {
       date: "7 Noviembre 2026",
       category: "Ctrl+Ella",
       link: "/ctrl-ella/objetivos-smart-metas-plan-crecer-en-tecnologia",
+    },
+    // Fuera de las cinco visibles desde el 3 de diciembre: el Demo Day lo
+    // enlaza y cuenta lo mismo, más al día. Así la portada no es toda Vonage.
+    {
+      id: "33",
+      title: "Construimos juntas: el piloto con Vonage",
+      description:
+        "Quince mujeres y cuatro mentoras de FemCoders Club construyen cuatro aplicaciones con las APIs de Vonage. Te presentamos los equipos antes de la demo final.",
+      image: "/assets/noticias/piloto-vonage-cuatro-proyectos-home.jpg",
+      imageAlt: "Imagen creada con IA: los logotipos de FemCoders Club y Vonage sobre los cuatro proyectos del piloto: visitas de pisos sin estafas, recepcionista de voz para restaurantes, atención al cliente de una tienda de moda y averías del hogar por vídeo",
+      aiGenerated: true,
+      date: "22 Noviembre 2026",
+      category: "Noticias",
+      link: "/noticias/piloto-vonage-cuatro-proyectos",
     },
     {
       id: "29",

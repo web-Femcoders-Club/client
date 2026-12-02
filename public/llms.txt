@@ -528,9 +528,14 @@ Source: https://www.femcodersclub.com/ (section «Empresas que han confiado en n
 
 ## Blog posts
 
-Complete index of the 62 articles published on the FemCoders Club blog.
+Complete index of the 63 articles published on the FemCoders Club blog.
 
-### News (24)
+### News (25)
+
+- Demo Day: Construyendo con Vonage
+  URL: https://www.femcodersclub.com/noticias/demo-day-vonage-barcelona-2026
+  Published: 2026-12-03
+  Summary: Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.
 
 - Tercer aniversario: mujeres, talento e IA
   URL: https://www.femcodersclub.com/noticias/tercer-aniversario-femcoders-club
