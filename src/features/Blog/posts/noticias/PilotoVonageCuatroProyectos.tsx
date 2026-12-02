@@ -318,6 +318,13 @@ const PilotoVonageCuatroProyectos: React.FC = () => (
           cómo las han construido. Tenemos muchas ganas de ver sus proyectos y seguir dando
           visibilidad a su trabajo. 💜
         </p>
+        <p>
+          Te contamos la agenda y cómo inscribirte en{" "}
+          <Link to="/noticias/demo-day-vonage-barcelona-2026">
+            Demo Day: Construyendo con Vonage, el 11 de diciembre en AI Campus Barcelona
+          </Link>
+          .
+        </p>
       </SeccionPost>
       <SeccionPost titulo="¿Te apetece construir en comunidad?" id="proximos-proyectos">
         <p>
