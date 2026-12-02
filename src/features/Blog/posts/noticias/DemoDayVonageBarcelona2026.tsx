@@ -24,6 +24,8 @@ import { articleSchema } from "../../components/articleSchema";
 const RUTA = "/noticias/demo-day-vonage-barcelona-2026";
 const INSCRIPCION = "https://www.aicampus.barcelona/es/program/demo-day-construyendo-con-vonage-2026-12-11";
 const REPOSITORIOS = "https://github.com/femCodersClub-vonage-program";
+const LEARNING_CENTER = "https://developer.vonage.com/en/learning-center";
+const WEB_AI_CAMPUS = "https://www.aicampus.barcelona/es";
 
 const PROYECTOS = [
   {
@@ -149,7 +151,7 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
         content="https://www.femcodersclub.com/assets/noticias/demo-day-vonage-barcelona-2026.jpg"
       />
 
-      <meta property="article:published_time" content="2026-12-03T09:00:00Z" />
+      <meta property="article:published_time" content="2026-12-02T20:00:00Z" />
       <meta property="article:author" content="FemCoders Club" />
       <meta property="article:section" content="Noticias" />
       <meta property="article:tag" content="Vonage" />
@@ -168,7 +170,7 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
             description:
               "El 11 de diciembre, cuatro equipos de FemCoders Club presentan en AI Campus Barcelona las aplicaciones que han creado con las APIs de Vonage. Entrada gratuita.",
             image: "/assets/noticias/demo-day-vonage-barcelona-2026.jpg",
-            datePublished: "2026-12-03T09:00:00Z",
+            datePublished: "2026-12-02T20:00:00Z",
             about: {
               "@type": "Event",
               name: "Demo Day: Construyendo con Vonage",
@@ -228,7 +230,11 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
       entradilla={
         <>
           <p>
-            El viernes 11 de diciembre de 2026 celebramos en AI Campus Barcelona el{" "}
+            El viernes 11 de diciembre de 2026 celebramos en{" "}
+            <a href={WEB_AI_CAMPUS} target="_blank" rel="noopener noreferrer">
+              AI Campus Barcelona
+            </a>{" "}
+            el{" "}
             <strong>Demo Day: Construyendo con Vonage</strong>, la tarde con la que cerramos nuestro
             programa piloto con Vonage. Después de seis semanas de aprendizaje, mentoría y trabajo
             en equipo, las participantes presentarán las aplicaciones que han desarrollado con las
@@ -246,12 +252,17 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
     >
       <SeccionPost titulo="De la formación a una aplicación en equipo" id="programa">
         <p>
-          El programa piloto nació de nuestra participación en el{" "}
+          <Link to="/noticias/proyecto-piloto-apis-vonage">El programa piloto</Link> nació de
+          nuestra participación en el{" "}
           <Link to="/noticias/vonage-community-partnership-program">
             Vonage Community Partnership Program
           </Link>
-          . Queríamos aprender construyendo: primero con los <em>learning paths</em> de Vonage, que
-          terminan con un certificado, y después desarrollando en equipo una aplicación con sus APIs.
+          . Queríamos aprender construyendo: primero con los{" "}
+          <a href={LEARNING_CENTER} target="_blank" rel="noopener noreferrer">
+            <em>learning paths</em> del Vonage Learning Center
+          </a>
+          , que terminan con un certificado, y después desarrollando en equipo una aplicación con
+          sus APIs.
         </p>
         <p>
           Durante estas semanas, cuatro equipos han trabajado en remoto, cada uno con una mentora de
@@ -274,19 +285,23 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
           ¿Qué tienen en común un restaurante, una tienda de moda, una visita a un piso y una avería
           en casa? Son los escenarios de los que partieron los equipos para pensar cómo la voz, los
           mensajes y el vídeo pueden ahorrar tiempo y dar confianza a las personas implicadas. El
-          código de los cuatro proyectos es público, así que puedes echarle un vistazo antes del
-          Demo Day.
+          código de los cuatro proyectos es público, en{" "}
+          <a href={REPOSITORIOS} target="_blank" rel="noopener noreferrer">
+            la organización del programa en GitHub
+          </a>
+          , así que puedes echarle un vistazo antes del Demo Day.
         </p>
         {PROYECTOS.map((p) => (
           <div key={p.repositorio}>
             <h3>{p.nombre}</h3>
             <p>{p.descripcion}</p>
             <p>
-              Utiliza las APIs {p.apis} de Vonage, con {p.mentora} como mentora.{" "}
+              Con {p.mentora} como mentora y las APIs {p.apis} de Vonage.
+            </p>
+            <p>
               <a href={`${REPOSITORIOS}/${p.repositorio}`} target="_blank" rel="noopener noreferrer">
                 Ver el proyecto {p.nombre} en GitHub
               </a>
-              .
             </p>
           </div>
         ))}
@@ -302,7 +317,8 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
           Nos gustaría que fuera una tarde tranquila y cercana, con tiempo para conversar, hacer
           networking, picar algo y alguna sorpresa. Si es la primera vez que vienes a un encuentro
           de FemCoders Club, es una buena ocasión para conocer la comunidad y los proyectos que
-          vendrán.
+          vendrán. Los próximos encuentros los encontrarás en nuestra{" "}
+          <Link to="/eventos">página de eventos</Link>.
         </p>
       </SeccionPost>
 
@@ -359,7 +375,8 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
           mentoras y al equipo de apoyo por acompañarlos semana a semana. Gracias a Vonage por hacer
           posible el programa, y en especial a Lucinda Abberley, Global Community Manager de
           Developer Relations en Vonage, por su cercanía durante todo el camino. Y gracias a AI
-          Campus Barcelona por abrirnos de nuevo sus puertas.
+          Campus Barcelona por abrirnos de nuevo sus puertas, como hizo en{" "}
+          <Link to="/noticias/tercer-aniversario-femcoders-club">nuestro tercer aniversario</Link>.
         </p>
         <p>
           Si te gustaría participar en los próximos proyectos de la comunidad,{" "}

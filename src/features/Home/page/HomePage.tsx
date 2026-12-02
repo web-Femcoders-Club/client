@@ -391,7 +391,7 @@ const HomePage: React.FC = () => {
       // recorte del carrusel.
       image: "/assets/noticias/demo-day-vonage-barcelona-2026-home.jpg",
       imageAlt: "Cartel del Demo Day: Construyendo con Vonage, el viernes 11 de diciembre a las 18:00 en AI Campus Barcelona, con los logotipos de FemCoders Club y Vonage",
-      date: "3 Diciembre 2026",
+      date: "2 Diciembre 2026",
       category: "Noticias",
       link: "/noticias/demo-day-vonage-barcelona-2026",
     },
@@ -444,7 +444,7 @@ const HomePage: React.FC = () => {
       category: "Ctrl+Ella",
       link: "/ctrl-ella/objetivos-smart-metas-plan-crecer-en-tecnologia",
     },
-    // Fuera de las cinco visibles desde el 3 de diciembre: el Demo Day lo
+    // Fuera de las cinco visibles desde el 2 de diciembre: el Demo Day lo
     // enlaza y cuenta lo mismo, más al día. Así la portada no es toda Vonage.
     {
       id: "33",

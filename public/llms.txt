@@ -274,12 +274,18 @@ Organizamos eventos presenciales en Barcelona y sesiones online con profesionale
 
 Llevamos más de 40 eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.
 
-### Upcoming events (1)
+### Upcoming events (2)
 
 - Mantener la confianza cuando todo te hace dudar
   Date: 2026-12-09
   Summary: Cuando algo sale mal en el trabajo a menudo nuestra primera reacción suele ser dudar de nosotras.
   Tickets: https://www.eventbrite.es/e/entradas-mantener-la-confianza-cuando-todo-te-hace-dudar-2005221716132
+
+- Demo Day: Construyendo con Vonage
+  Date: 2026-12-11
+  Location: AI Campus Barcelona, Carrer de Jesús 3, Barcelona
+  Summary: Cerramos el programa piloto de FemCoders Club con Vonage: cuatro equipos presentan las aplicaciones que han desarrollado durante seis semanas con las APIs de Vonage. Una recepcionista virtual de voz para restaurantes, un asistente de atención al cliente para tiendas de moda, visitas inmobiliarias seguras y asistencia por vídeo para averías del hogar. Después habrá turno de preguntas, networking, picoteo y alguna sorpresa. Entrada gratuita, con inscripción en la web de AI Campus.
+  Tickets: https://www.aicampus.barcelona/es/program/demo-day-construyendo-con-vonage-2026-12-11
 
 ### Speakers
 
@@ -534,7 +540,7 @@ Complete index of the 63 articles published on the FemCoders Club blog.
 
 - Demo Day: Construyendo con Vonage
   URL: https://www.femcodersclub.com/noticias/demo-day-vonage-barcelona-2026
-  Published: 2026-12-03
+  Published: 2026-12-02
   Summary: Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.
 
 - Tercer aniversario: mujeres, talento e IA
