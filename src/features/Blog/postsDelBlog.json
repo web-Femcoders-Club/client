@@ -1,5 +1,25 @@
 [
   {
+    "ruta": "/noticias/demo-day-vonage-barcelona-2026",
+    "titulo": "Demo Day: Construyendo con Vonage",
+    "descripcion": "Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.",
+    "imagen": "/assets/noticias/demo-day-vonage-barcelona-2026.jpg",
+    "proporcion": 1.905,
+    "fecha": "2026-12-02",
+    "seccion": "noticia",
+    "tema": "FemCoders Club"
+  },
+  {
+    "ruta": "/noticias/tercer-aniversario-femcoders-club",
+    "titulo": "Tercer aniversario: mujeres, talento e IA",
+    "descripcion": "Celebramos tres años de FemCoders Club en AI Campus Barcelona, con Vonage. Recupera las charlas de Virginia Carreras y Anna Tsolakou sobre mujeres, talento e IA.",
+    "imagen": "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-060.jpg",
+    "proporcion": 1.9,
+    "fecha": "2026-11-28",
+    "seccion": "noticia",
+    "tema": "FemCoders Club"
+  },
+  {
     "ruta": "/ctrl-ella/entrevista-tech-como-prepararla",
     "titulo": "Cómo preparar una entrevista tech: guía con método STAR",
     "descripcion": "Prepara una entrevista tech sin parecer otra persona: cómo responder «háblame de ti», contar tus proyectos, usar el método STAR y hacer tus preguntas.",

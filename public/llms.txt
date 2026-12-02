@@ -274,18 +274,25 @@ Organizamos eventos presenciales en Barcelona y sesiones online con profesionale
 
 Llevamos más de 40 eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.
 
-### Upcoming events (1)
+### Upcoming events (2)
 
-- Dev3pack Global Hackathon: Build Station en Barcelona
-  Date: 2026-11-28
+- Mantener la confianza cuando todo te hace dudar
+  Date: 2026-12-09
+  Summary: Cuando algo sale mal en el trabajo a menudo nuestra primera reacción suele ser dudar de nosotras.
+  Tickets: https://www.eventbrite.es/e/entradas-mantener-la-confianza-cuando-todo-te-hace-dudar-2005221716132
+
+- Demo Day: Construyendo con Vonage
+  Date: 2026-12-11
   Location: AI Campus Barcelona, Carrer de Jesús 3, Barcelona
-  Summary: Hackathon universitario global de Dev3pack y Solana Foundation, del 27 al 29 de noviembre. En Barcelona nos encontramos en persona el sábado 28, de 10:00 a 18:00, en AI Campus: un día para construir en equipo, con un track exclusivo de Vonage y mentoría de FemCoders Club y La Familia. No hace falta experiencia previa, solo ganas de participar. La inscripción la gestiona Dev3pack y está abierta hasta el 26 de noviembre.
-  Tickets: https://app.dev3pack.xyz/s/SPAIN
+  Summary: Cerramos el programa piloto de FemCoders Club con Vonage: cuatro equipos presentan las aplicaciones que han desarrollado durante seis semanas con las APIs de Vonage. Una recepcionista virtual de voz para restaurantes, un asistente de atención al cliente para tiendas de moda, visitas inmobiliarias seguras y asistencia por vídeo para averías del hogar. Después habrá turno de preguntas, networking, picoteo y alguna sorpresa. Entrada gratuita, con inscripción en la web de AI Campus.
+  Tickets: https://www.aicampus.barcelona/es/program/demo-day-construyendo-con-vonage-2026-12-11
 
 ### Speakers
 
 En nuestros eventos participan profesionales de distintos ámbitos del sector tecnológico, con trayectorias, perfiles y perspectivas diversas. Comparten conocimientos, experiencias y aprendizajes reales que aportan nuevas perspectivas, generan referentes y abren caminos dentro del sector.
 
+- Virginia Carreras, de Smart Equality, en el tercer aniversario de FemCoders Club en AI Campus Barcelona: cómo aprovechar la inteligencia artificial sin dejar de cuestionar sus sesgos de género. 20 de noviembre de 2026.
+- Anna Tsolakou, de Vonage, en el tercer aniversario de FemCoders Club en AI Campus Barcelona: lo que le han enseñado diez años en Developer Relations, de la experiencia de developer a la de los agentes de IA. 20 de noviembre de 2026.
 - Ponencias femeninas en el evento de FemCoders Club, destacando el talento y la experiencia de nuestras ponentes en el sector tecnológico.
 - Segundo taller presencial con Jennifer C. Neyra en el Canòdrom: cómo construir y comunicar tu propuesta de valor para destacar en los procesos de selección del sector IT.
 - Liderando la revolución de la IA con talento femenino en tecnología, en colaboración con InfoJobs y NTT Data.
@@ -326,7 +333,12 @@ En nuestros eventos participan profesionales de distintos ámbitos del sector te
 - Rocío Cejudo, experta en accesibilidad y ciberseguridad, compartió valiosas estrategias para crear experiencias digitales más seguras e inclusivas en su charla.
 - Lorena Salvador abordó cómo diseñar webs y aplicaciones teniendo en cuenta la accesibilidad, destacando buenas prácticas para garantizar experiencias inclusivas para todos.
 
-### Past events (35, most recent first)
+### Past events (36, most recent first)
+
+- Dev3pack Global Hackathon: Build Station en Barcelona
+  Date: 2026-11-28
+  Location: AI Campus Barcelona, Carrer de Jesús 3, Barcelona
+  Summary: Hackathon universitario global de Dev3pack y Solana Foundation, del 27 al 29 de noviembre. En Barcelona nos encontramos en persona el sábado 28, de 10:00 a 18:00, en AI Campus: un día para construir en equipo, con un track exclusivo de Vonage y mentoría de FemCoders Club y La Familia. No hace falta experiencia previa, solo ganas de participar. La inscripción la gestiona Dev3pack y está abierta hasta el 26 de noviembre.
 
 - Mujeres, talento e IA: celebramos tres años de FemCoders Club
   Date: 2026-11-20
@@ -522,9 +534,19 @@ Source: https://www.femcodersclub.com/ (section «Empresas que han confiado en n
 
 ## Blog posts
 
-Complete index of the 62 articles published on the FemCoders Club blog.
+Complete index of the 64 articles published on the FemCoders Club blog.
 
-### News (23)
+### News (25)
+
+- Demo Day: Construyendo con Vonage
+  URL: https://www.femcodersclub.com/noticias/demo-day-vonage-barcelona-2026
+  Published: 2026-12-02
+  Summary: Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.
+
+- Tercer aniversario: mujeres, talento e IA
+  URL: https://www.femcodersclub.com/noticias/tercer-aniversario-femcoders-club
+  Published: 2026-11-28
+  Summary: Celebramos tres años de FemCoders Club en AI Campus Barcelona, con Vonage. Recupera las charlas de Virginia Carreras y Anna Tsolakou sobre mujeres, talento e IA.
 
 - Construimos juntas: el piloto con Vonage
   URL: https://www.femcodersclub.com/noticias/piloto-vonage-cuatro-proyectos

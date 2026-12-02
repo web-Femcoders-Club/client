@@ -9,7 +9,8 @@ import { articleSchema } from "../../components/articleSchema";
  * Avance del piloto con Vonage, tres semanas después de arrancar. Sigue al
  * post del 11 de octubre («De aprender a construir…»): cuatro proyectos,
  * cuatro mentoras, el vídeo con los equipos, el learning path con
- * certificado, las sesiones de Vonage y la demo final del 4 de diciembre.
+ * certificado, las sesiones de Vonage y la demo final, que se movió del 4 al
+ * 11 de diciembre (actualizado el 2 de diciembre).
  * Sin detalle técnico ni capturas: las aplicaciones se enseñan en la demo.
  *
  * Nombres: todas las personas del vídeo dieron permiso para el vídeo. Una de
@@ -93,6 +94,7 @@ const PilotoVonageCuatroProyectos: React.FC = () => (
       />
 
       <meta property="article:published_time" content="2026-11-22T10:00:00Z" />
+      <meta property="article:modified_time" content="2026-12-02T20:00:00Z" />
       <meta property="article:author" content="FemCoders Club" />
       <meta property="article:section" content="Noticias" />
       <meta property="article:tag" content="Vonage" />
@@ -112,6 +114,7 @@ const PilotoVonageCuatroProyectos: React.FC = () => (
               "Quince mujeres y cuatro mentoras de FemCoders Club construyen cuatro aplicaciones con las APIs de Vonage. Te presentamos los equipos antes de la demo final.",
             image: "/assets/noticias/piloto-vonage-cuatro-proyectos.jpg",
             datePublished: "2026-11-22T10:00:00Z",
+            dateModified: "2026-12-02T20:00:00Z",
             about: { "@type": "Organization", name: "Vonage", url: "https://www.vonage.com" },
             video: {
               "@type": "VideoObject",
@@ -309,11 +312,18 @@ const PilotoVonageCuatroProyectos: React.FC = () => (
         </p>
       </SeccionPost>
 
-      <SeccionPost titulo="El 4 de diciembre, los equipos nos enseñan sus proyectos" id="demo-final">
+      <SeccionPost titulo="El 11 de diciembre, los equipos nos enseñan sus proyectos" id="demo-final">
         <p>
-          El 4 de diciembre de 2026 los equipos presentarán sus aplicaciones en la demo final y compartirán
+          El 11 de diciembre de 2026 los equipos presentarán sus aplicaciones en la demo final y compartirán
           cómo las han construido. Tenemos muchas ganas de ver sus proyectos y seguir dando
           visibilidad a su trabajo. 💜
+        </p>
+        <p>
+          Te contamos la agenda y cómo inscribirte en{" "}
+          <Link to="/noticias/demo-day-vonage-barcelona-2026">
+            Demo Day: Construyendo con Vonage, el 11 de diciembre en AI Campus Barcelona
+          </Link>
+          .
         </p>
       </SeccionPost>
       <SeccionPost titulo="¿Te apetece construir en comunidad?" id="proximos-proyectos">

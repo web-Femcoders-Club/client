@@ -57,6 +57,16 @@ export const PONENTES = {
     "En nuestros eventos participan profesionales de distintos ámbitos del sector tecnológico, con trayectorias, perfiles y perspectivas diversas. Comparten conocimientos, experiencias y aprendizajes reales que aportan nuevas perspectivas, generan referentes y abren caminos dentro del sector.",
   fotos: [
     {
+      src: "/assets/eventos2026/virginia-carreras-smart-equality-aniversario-femcoders-2026.jpg",
+      texto:
+        "Virginia Carreras, de Smart Equality, en el tercer aniversario de FemCoders Club en AI Campus Barcelona: cómo aprovechar la inteligencia artificial sin dejar de cuestionar sus sesgos de género. 20 de noviembre de 2026.",
+    },
+    {
+      src: "/assets/eventos2026/anna-tsolakou-vonage-aniversario-femcoders-2026.jpg",
+      texto:
+        "Anna Tsolakou, de Vonage, en el tercer aniversario de FemCoders Club en AI Campus Barcelona: lo que le han enseñado diez años en Developer Relations, de la experiencia de developer a la de los agentes de IA. 20 de noviembre de 2026.",
+    },
+    {
       src: "/assets/eventos2026/ponencias-femeninas-femCodersClub.webp",
       texto:
         "Ponencias femeninas en el evento de FemCoders Club, destacando el talento y la experiencia de nuestras ponentes en el sector tecnológico.",
