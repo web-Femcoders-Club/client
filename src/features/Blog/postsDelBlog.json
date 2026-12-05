@@ -1,5 +1,16 @@
 [
   {
+    "ruta": "/ctrl-ella/como-negociar-salario-tecnologia",
+    "titulo": "Cómo negociar tu salario en tecnología: guía y frases",
+    "descripcion": "Prepara tu rango salarial, responde a «¿cuáles son tus expectativas?» y negocia una oferta en tecnología con criterio, frases útiles y señales de alerta.",
+    "imagen": "/assets/ctrl-ella/portada-por-defecto.webp",
+    "proporcion": 1.9,
+    "fecha": "2026-12-05",
+    "seccion": "ctrl-ella",
+    "tema": "Ctrl+Ella",
+    "imagenConIA": true
+  },
+  {
     "ruta": "/noticias/demo-day-vonage-barcelona-2026",
     "titulo": "Demo Day: Construyendo con Vonage",
     "descripcion": "Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.",
