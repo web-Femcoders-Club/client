@@ -243,6 +243,9 @@ const ObjetivosSmart = lazy(
 const CvTech = lazy(
   () => import("../features/Blog/posts/ctrl-ella/CvTech")
 );
+const AprendizajeContinuo = lazy(
+  () => import("../features/Blog/posts/ctrl-ella/AprendizajeContinuo")
+);
 const TestingJavaScriptSinFrameworks = lazy(
   () =>
     import("../features/Blog/posts/recursos/js/TestingJavaScriptSinFrameworks")
@@ -1086,6 +1089,16 @@ const RouterComponent: React.FC = () => {
               <Layout>
                 <Suspense fallback={<Loader />}>
                   <CvTech />
+                </Suspense>
+              </Layout>
+            }
+          />
+          <Route
+            path="/ctrl-ella/como-seguir-aprendiendo-en-tecnologia"
+            element={
+              <Layout>
+                <Suspense fallback={<Loader />}>
+                  <AprendizajeContinuo />
                 </Suspense>
               </Layout>
             }
