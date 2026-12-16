@@ -325,6 +325,11 @@ const PilotoVonageCuatroProyectos: React.FC = () => (
           </Link>
           .
         </p>
+        <p>
+          Y si quieres saber cómo fue la tarde, con fotos y con lo que nos han contado las
+          participantes, te lo contamos en{" "}
+          <Link to="/noticias/cronica-demo-day-vonage-barcelona-2026">la crónica del Demo Day</Link>.
+        </p>
       </SeccionPost>
       <SeccionPost titulo="¿Te apetece construir en comunidad?" id="proximos-proyectos">
         <p>

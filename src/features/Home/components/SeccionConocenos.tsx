@@ -24,7 +24,7 @@ interface SeccionConocenosProps {
   tiempoRestante: TiempoRestante;
   enTransicion: boolean;
   alElegirEvento: (indice: number) => void;
-  /** Avisos temporales bajo las dos tarjetas (ahora, la encuesta). */
+  /** Avisos temporales bajo las dos tarjetas (ahora ninguno: la encuesta pasó a Testimonios). */
   children?: React.ReactNode;
 }
 

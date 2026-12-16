@@ -32,6 +32,7 @@ import { DESCRIPCION_EQUIPO, TITULO_PAGINA_EQUIPO } from "../src/features/Team/c
 import { codigoConductaHtml } from "./contenidoCodigoConducta";
 import { META_CODIGO } from "../src/features/CodigoConducta/contenido";
 import { META_REGISTRO } from "../src/features/User/contenido";
+import { PREMIOS, premioParaJsonLd } from "../src/data/premios";
 import type { PostSection } from "./postsIndex";
 
 export interface RutaMeta {
@@ -195,6 +196,8 @@ export const RUTAS_SPA: Record<string, RutaMeta> = {
         // octubre de 2026). Sin `numberOfEmployees`: en una asociación de
         // voluntarias diría que tiene empleadas.
         founder: fundadorasJsonLd(),
+        // Desde src/data/premios.ts; la página los enseña en la presentación.
+        award: PREMIOS.map(premioParaJsonLd),
         knowsAbout: [
           "mujeres en tecnología", "diversidad en tech", "desarrollo web", "JavaScript", "CSS", "HTML", "React", "inteligencia artificial", "open source",
         ],
