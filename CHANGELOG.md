@@ -5,6 +5,30 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Noticia: crónica del Demo Day con Vonage
+
+#### Añadido
+- **Crónica del Demo Day** (`/noticias/cronica-demo-day-vonage-barcelona-2026`):
+  cómo fue la tarde del 11 de diciembre en AI Campus Barcelona, con las
+  participantes de fuera conectadas por Meet. Lleva el mensaje en vídeo de Lucinda
+  Abberley, los certificados simbólicos y tres testimonios. También los cuatro
+  proyectos con su repositorio, la cita de Irina Ichim en el comunicado del
+  Vonage Learning Center con los enlaces de prensa, los créditos de API y la
+  lista de espera.
+- **Testimonios** (`src/data/testimonios.ts`): las nueve respuestas del formulario,
+  cada una con la firma que autorizó (una anónima). Los textos son literales,
+  con solo las erratas corregidas. La crónica cita tres; la sección de la
+  portada vendrá después.
+- **Fotos del Demo Day**: portada 1200x630, 4:3 para el carrusel, la galería de
+  Inicio y tres fotos en el post. En la de grupo, los nombres de los
+  certificados van difuminados.
+
+#### Cambiado
+- **Anuncio del Demo Day**: un aviso arriba enlaza a la crónica, y
+  `og:description` y `twitter:description` pasan a pasado.
+- **Portada**: la crónica entra la primera y el anuncio sale de las cinco
+  noticias visibles; la foto de grupo abre la galería.
+
 ### Noticia: Demo Day, «Construyendo con Vonage»
 
 #### Añadido
