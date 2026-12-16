@@ -49,6 +49,28 @@ const PRENSA = [
   },
 ];
 
+/*
+ * Dónde enlaza cada mentora: el LinkedIn que ya usamos en otros posts y en los
+ * README de los repos; Irina, su web. Todas dieron permiso. Sin enlace, el
+ * nombre sale sin él.
+ */
+const WEB_MENTORAS: Record<string, string> = {
+  "Gabriela Bustamante": "https://www.linkedin.com/in/gabriela-bustamante-/",
+  "Elvia Benedith": "https://www.linkedin.com/in/elvia-benedith/",
+  "Irina Ichim": WEB_IRINA,
+};
+
+const Mentora: React.FC<{ nombre: string }> = ({ nombre }) => {
+  const web = WEB_MENTORAS[nombre];
+  return web ? (
+    <a href={web} target="_blank" rel="noopener noreferrer">
+      {nombre}
+    </a>
+  ) : (
+    <>{nombre}</>
+  );
+};
+
 // Mentoras: las mismas que en el anuncio del Demo Day y en el post de los equipos.
 const PROYECTOS = [
   {
@@ -64,7 +86,6 @@ const PROYECTOS = [
   {
     nombre: "Peephole: visitas inmobiliarias seguras",
     mentora: "Irina Ichim",
-    webMentora: WEB_IRINA,
     repositorio: "secure-property-viewing",
   },
   {
@@ -183,8 +204,8 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
             semanas, cuatro equipos de la comunidad, cada uno con una mentora como{" "}
             <em>tech lead</em>, han desarrollado aplicaciones con las APIs de Vonage, y esa tarde
             las presentaron ante todas las personas que nos acompañaron. Hubo demos, una de ellas
-            en directo, picoteo, certificados simbólicos y gorras para las participantes, y nos
-            reímos mucho.
+            en directo, picoteo, certificados simbólicos, gorras para las participantes y muy buen
+            ambiente.
           </p>
           <p>
             En esta crónica os contamos cómo fue la tarde, qué construyeron los equipos y dónde
@@ -282,15 +303,7 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
               <a href={`${REPOSITORIOS}/${p.repositorio}`} target="_blank" rel="noopener noreferrer">
                 {p.nombre}
               </a>
-              , con{" "}
-              {p.webMentora ? (
-                <a href={p.webMentora} target="_blank" rel="noopener noreferrer">
-                  {p.mentora}
-                </a>
-              ) : (
-                p.mentora
-              )}{" "}
-              como mentora.
+              , con <Mentora nombre={p.mentora} /> como mentora.
             </li>
           ))}
         </ul>
@@ -309,7 +322,7 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
         </p>
       </SeccionPost>
 
-      <SeccionPost titulo="El piloto, en el lanzamiento del Learning Center de Vonage" id="learning-center">
+      <SeccionPost titulo="El piloto, en el comunicado del Learning Center de Vonage" id="learning-center">
         <p>
           El 9 de diciembre, Vonage presentó su nuevo Learning Center, con once itinerarios de
           aprendizaje que llevan de los primeros pasos con sus APIs a una aplicación que funciona,
@@ -401,11 +414,9 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
           <Link to="/noticias/tercer-aniversario-femcoders-club">nuestro tercer aniversario</Link>.
         </p>
         <p>
-          A las mentoras, Gabriela Bustamante, Elvia Benedith, Mariellys Soto e{" "}
-          <a href={WEB_IRINA} target="_blank" rel="noopener noreferrer">
-            Irina Ichim
-          </a>
-          , gracias
+          A las mentoras, <Mentora nombre="Gabriela Bustamante" />,{" "}
+          <Mentora nombre="Elvia Benedith" />, <Mentora nombre="Mariellys Soto" /> e{" "}
+          <Mentora nombre="Irina Ichim" />, gracias
           por acompañar a vuestros equipos semana a semana. Y a todas las participantes: ¡qué gusto
           haber compartido esta experiencia con vosotras! Nos encanta ver cómo, cuando nos juntamos
           para hacer tecnología, también surgen nuevas amistades y ganas de seguir haciendo cosas

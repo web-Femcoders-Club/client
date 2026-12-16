@@ -149,6 +149,12 @@ const Voz: React.FC<{ testimonio: Testimonio; formato: Formato; activa: boolean 
  * carruseles: se para con el ratón encima o el foco de teclado dentro, tiene
  * botón para detenerlo (WCAG 2.2.2) y con «reducir movimiento» arranca
  * detenido. Las voces que no se ven están ocultas también para el lector.
+ *
+ * Accesibilidad: AA en el tiempo (2.2.2), no AAA (2.2.3). Con el relevo
+ * detenido solo se leen las voces que estén a la vista. Irina decidió el 16 de
+ * diciembre de 2026 no añadir botones de anterior y siguiente ni una lista
+ * oculta: es una animación ambiental que se puede parar, y la sección ya
+ * tiene bastantes controles.
  */
 const SeccionTestimonios: React.FC = () => {
   const estrecho = useSyncExternalStore(suscribirEstrecho, esEstrecho, () => false);
