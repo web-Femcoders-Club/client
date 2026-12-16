@@ -64,6 +64,7 @@ const PROYECTOS = [
   {
     nombre: "Peephole: visitas inmobiliarias seguras",
     mentora: "Irina Ichim",
+    webMentora: WEB_IRINA,
     repositorio: "secure-property-viewing",
   },
   {
@@ -193,7 +194,11 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
           </p>
           <p>
             La semana llegó, además, con otra alegría: Vonage incluyó las palabras de nuestra
-            cofundadora Irina Ichim sobre el piloto en el comunicado con el que presentó su nuevo
+            cofundadora{" "}
+            <a href={WEB_IRINA} target="_blank" rel="noopener noreferrer">
+              Irina Ichim
+            </a>{" "}
+            sobre el piloto en el comunicado con el que presentó su nuevo
             Learning Center.
           </p>
         </>
@@ -277,7 +282,15 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
               <a href={`${REPOSITORIOS}/${p.repositorio}`} target="_blank" rel="noopener noreferrer">
                 {p.nombre}
               </a>
-              , con {p.mentora} como mentora.
+              , con{" "}
+              {p.webMentora ? (
+                <a href={p.webMentora} target="_blank" rel="noopener noreferrer">
+                  {p.mentora}
+                </a>
+              ) : (
+                p.mentora
+              )}{" "}
+              como mentora.
             </li>
           ))}
         </ul>
@@ -388,7 +401,11 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
           <Link to="/noticias/tercer-aniversario-femcoders-club">nuestro tercer aniversario</Link>.
         </p>
         <p>
-          A las mentoras, Gabriela Bustamante, Elvia Benedith, Mariellys Soto e Irina Ichim, gracias
+          A las mentoras, Gabriela Bustamante, Elvia Benedith, Mariellys Soto e{" "}
+          <a href={WEB_IRINA} target="_blank" rel="noopener noreferrer">
+            Irina Ichim
+          </a>
+          , gracias
           por acompañar a vuestros equipos semana a semana. Y a todas las participantes: ¡qué gusto
           haber compartido esta experiencia con vosotras! Nos encanta ver cómo, cuando nos juntamos
           para hacer tecnología, también surgen nuevas amistades y ganas de seguir haciendo cosas
