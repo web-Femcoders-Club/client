@@ -259,7 +259,7 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
         ))}
       </SeccionPost>
 
-      <SeccionPost titulo="Los cuatro proyectos, con su código abierto" id="proyectos">
+      <SeccionPost titulo="Los cuatro proyectos, con su código en GitHub" id="proyectos">
         <p>
           Cada equipo partió de una situación cotidiana para pensar cómo la voz, los mensajes, la
           verificación y el vídeo pueden ahorrar tiempo y dar confianza a las personas implicadas.
