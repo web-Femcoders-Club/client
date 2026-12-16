@@ -1,8 +1,9 @@
 /*
  * Premios que ha recibido FemCoders Club, en un solo sitio. Los leen:
- * - el pie de página (un sello discreto que enlaza a la noticia);
- * - la presentación de «Quiénes somos» (src/features/About/contenido.ts),
- *   y con ella el HTML servido y public/llms.txt;
+ * - el pie de página y la presentación de «Quiénes somos»: un sello que
+ *   enlaza a la noticia (Footer.tsx, SeccionPresentacion.tsx);
+ * - el texto de «Quiénes somos» para el HTML servido y public/llms.txt
+ *   (scripts/contenidoQuienesSomos.ts);
  * - el JSON-LD de la Organization (`award`), en la portada y en «Quiénes
  *   somos» (scripts/prerenderMeta.ts y scripts/spaRoutesMeta.ts).
  *

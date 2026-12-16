@@ -102,7 +102,9 @@ const FccFooter = () => {
           {PREMIOS.map((premio) => (
             <li key={premio.noticia}>
               <Link to={premio.noticia} className="pie__premio">
-                <Award aria-hidden="true" />
+                <div className="fc-disco fc-disco--naranja pie__premio-disco" aria-hidden="true">
+                  <Award />
+                </div>
                 {nombreCorto(premio)}
               </Link>
             </li>

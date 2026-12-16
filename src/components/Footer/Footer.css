@@ -191,9 +191,11 @@
 /* ---------- Premios ---------- */
 
 /*
- * Sello discreto encima del copyright: icono y texto en lila claro, como el
- * copyright (más de 10:1 sobre el azul, AAA). Subrayado al pasar el ratón,
- * como «Únete al Slack». 44px de alto: objetivo táctil AAA.
+ * Sello encima del copyright: una píldora de cristal como los círculos de las
+ * redes, con el disco naranja de las tarjetas (`fc-disco--naranja`) y el texto
+ * en blanco (más de 10:1 sobre el azul, AAA). 44px de alto: objetivo táctil
+ * AAA. `.pie` delante del disco sube la especificidad: rediseno.css se carga
+ * después y si no ganaba su tamaño.
  */
 .pie__premios {
   display: flex;
@@ -208,25 +210,36 @@
 .pie__premio {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.6rem;
   min-height: 2.75rem;
+  padding: 0.3rem 1.1rem 0.3rem 0.3rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 0 0 1px rgba(255, 255, 255, 0.28);
   font-family: var(--font-primary);
   font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--color-lila-claro);
-  text-decoration: none;
-}
-
-.pie__premio svg {
-  flex-shrink: 0;
-  width: 1.15rem;
-  height: 1.15rem;
-}
-
-.pie__premio:hover {
+  font-weight: 600;
   color: #fff;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration: none;
+  transition: translate 0.2s ease, background-color 0.2s ease, box-shadow 0.25s ease;
+}
+
+.pie .pie__premio-disco {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+.pie .pie__premio-disco svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+/* Como los círculos de las redes: sube un poco y brilla. */
+.pie__premio:hover {
+  translate: 0 -2px;
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.5),
+    0 0 18px rgba(108, 99, 255, 0.55);
 }
 
 /* ---------- Foco y copyright ---------- */
@@ -239,6 +252,11 @@
 .pie__contacto:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 3px;
+}
+
+/* La regla global de foco (index.css) pone 2px de radio: la píldora lo pierde. */
+.pie__premio:focus-visible {
+  border-radius: 999px;
 }
 
 .pie__copyright {
@@ -287,11 +305,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pie__red {
+  .pie__red,
+  .pie__premio {
     transition: none;
   }
 
-  .pie__red:hover {
+  .pie__red:hover,
+  .pie__premio:hover {
     translate: none;
   }
 }

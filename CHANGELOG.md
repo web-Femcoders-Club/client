@@ -11,11 +11,13 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 - **Premios del club** (`src/data/premios.ts`): una sola lista para todos los
   sitios que los citan. Por ahora, el de los STEM Awards Barcelona 2026. Los
   premios de equipos en hackatones no entran.
-- **Pie**: un sello discreto con el premio que enlaza a su noticia.
+- **Pie**: un sello con el premio que enlaza a su noticia: píldora de cristal,
+  como los círculos de las redes, con el disco naranja (`fc-disco--naranja`).
 - **Datos estructurados**: `award` en la Organization de la portada y de
   «Quiénes somos».
-- **Quiénes somos**: el premio, entre los datos de la presentación (también en
-  `llms.txt`).
+- **Quiénes somos**: el premio, como sello blanco con relieve debajo de los
+  datos de la presentación y enlazado a su noticia. En el HTML servido y en
+  `llms.txt` va con los datos.
 
 ### Portada: testimonios de la comunidad, con la encuesta
 

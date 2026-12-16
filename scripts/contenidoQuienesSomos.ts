@@ -20,6 +20,10 @@ import {
   type Titulo,
 } from "../src/features/About/contenido";
 import { VIDEO_COMUNIDAD } from "../src/features/About/videoComunidad";
+import { nombreCorto, PREMIOS } from "../src/data/premios";
+
+// Los datos y, después, los premios: en la página van como sello aparte.
+const DATOS = [...PRESENTACION.datos, ...PREMIOS.map(nombreCorto)];
 
 const SITIO = "https://www.femcodersclub.com";
 const URL_PAGINA = `${SITIO}/femcoders-quienes-somos`;
@@ -51,7 +55,7 @@ export function quienesSomosHtml(): string {
     "<main>",
     `<h1>${escapar(PRESENTACION.marca)}: ${escapar(titulo(PRESENTACION.titulo))}</h1>`,
     p(PRESENTACION.parrafo),
-    `<ul>${PRESENTACION.datos.map((d) => `<li>${escapar(d)}</li>`).join("")}</ul>`,
+    `<ul>${DATOS.map((d) => `<li>${escapar(d)}</li>`).join("")}</ul>`,
     `<h2>${escapar(VIDEO_COMUNIDAD.titulo)}</h2>`,
     `<p>${escapar(VIDEO_COMUNIDAD.descripcion)} <a href="${VIDEO_COMUNIDAD.youtube}">Verlo en YouTube</a></p>`,
 
@@ -106,7 +110,7 @@ export function quienesSomosMarkdown(): string {
     "",
     fragmentosMd(PRESENTACION.parrafo),
     "",
-    PRESENTACION.datos.join(" · "),
+    DATOS.join(" · "),
     "",
     `Video: ${VIDEO_COMUNIDAD.titulo}. ${VIDEO_COMUNIDAD.descripcion} ${VIDEO_COMUNIDAD.youtube}`,
     "",
