@@ -1,8 +1,9 @@
 import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { BsGithub, BsInstagram, BsLinkedin, BsSpotify, BsTwitterX, BsYoutube } from "react-icons/bs";
-import { Slack } from "lucide-react";
+import { Award, Slack } from "lucide-react";
 import { ModalContext } from "../../context/ModalContext";
+import { nombreCorto, PREMIOS } from "../../data/premios";
 import { REDES_SOCIALES } from "../../data/redesSociales";
 import { SLACK_INVITE_URL } from "../../utils/constants";
 import "./Footer.css";
@@ -95,6 +96,20 @@ const FccFooter = () => {
             Contacto
           </Link>
         </div>
+
+        {/* Sello discreto de cada premio, enlazado a la noticia que lo cuenta. */}
+        <ul className="pie__premios">
+          {PREMIOS.map((premio) => (
+            <li key={premio.noticia}>
+              <Link to={premio.noticia} className="pie__premio">
+                <div className="fc-disco fc-disco--naranja pie__premio-disco" aria-hidden="true">
+                  <Award />
+                </div>
+                {nombreCorto(premio)}
+              </Link>
+            </li>
+          ))}
+        </ul>
 
         <p className="pie__copyright">©{anios} FemCoders Club. Todos los derechos reservados.</p>
       </div>

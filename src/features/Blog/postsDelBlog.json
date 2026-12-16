@@ -1,5 +1,15 @@
 [
   {
+    "ruta": "/noticias/cronica-demo-day-vonage-barcelona-2026",
+    "titulo": "Así fue el Demo Day del piloto con Vonage",
+    "descripcion": "Cuatro proyectos, una demo en directo, certificados y muchas risas: así fue la tarde con la que cerramos seis semanas de código y comunidad.",
+    "imagen": "/assets/noticias/cronica-demo-day-vonage-barcelona-2026.jpg",
+    "proporcion": 1.905,
+    "fecha": "2026-12-16",
+    "seccion": "noticia",
+    "tema": "FemCoders Club"
+  },
+  {
     "ruta": "/ctrl-ella/como-negociar-salario-tecnologia",
     "titulo": "Cómo negociar tu salario en tecnología: guía y frases",
     "descripcion": "Prepara tu rango salarial, responde a «¿cuáles son tus expectativas?» y negocia una oferta en tecnología con criterio, frases útiles y señales de alerta.",
@@ -13,7 +23,7 @@
   {
     "ruta": "/noticias/demo-day-vonage-barcelona-2026",
     "titulo": "Demo Day: Construyendo con Vonage",
-    "descripcion": "Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita.",
+    "descripcion": "El 11 de diciembre, cuatro equipos de FemCoders Club presentaron en AI Campus Barcelona lo que han construido con Vonage. Te lo contamos en la crónica.",
     "imagen": "/assets/noticias/demo-day-vonage-barcelona-2026.jpg",
     "proporcion": 1.905,
     "fecha": "2026-12-02",
