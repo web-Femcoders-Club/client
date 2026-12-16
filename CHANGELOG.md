@@ -5,6 +5,66 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Premio STEM Ecosystem Professional Career
+
+#### Añadido
+- **Premios del club** (`src/data/premios.ts`): una sola lista para todos los
+  sitios que los citan. Por ahora, el de los STEM Awards Barcelona 2026. Los
+  premios de equipos en hackatones no entran.
+- **Pie**: un sello con el premio que enlaza a su noticia: píldora de cristal,
+  como los círculos de las redes, con el disco naranja (`fc-disco--naranja`).
+- **Datos estructurados**: `award` en la Organization de la portada y de
+  «Quiénes somos».
+- **Quiénes somos**: el premio, como sello blanco con relieve debajo de los
+  datos de la presentación y enlazado a su noticia. En el HTML servido y en
+  `llms.txt` va con los datos.
+
+### Portada: testimonios de la comunidad, con la encuesta
+
+#### Añadido
+- **Sección de testimonios** (`SeccionTestimonios`): un collage de bocadillos
+  entre Empresas y Contacto que cabe en una pantalla. Cuatro huecos con
+  formatos distintos van relevando las nueve voces con un fundido lento, de una
+  en una y solo con la sección a la vista. Se para con el ratón encima o el
+  foco de teclado dentro, tiene botón de detener y, con «reducir movimiento»,
+  arranca detenida. En móvil, un solo bocadillo. Fotos de las participantes
+  que la autorizaron, en `public/assets/testimonios/`.
+  Tras la revisión de accesibilidad: el botón va antes que las voces en el
+  árbol, el primer hueco es el último en cambiar, cada firma es el
+  `figcaption` directo de su `figure` y, con zoom al 400 %, el relevo arranca.
+
+#### Cambiado
+- **Encuesta de la comunidad**: en la portada sale de «Conócenos» y pasa a
+  esta sección como el bocadillo «Tú» (variante `voz` de `EncuestaComunidad`).
+  En /welcome sigue igual.
+- **Testimonios** (`src/data/testimonios.ts`): fotos, frases destacadas y
+  «Alba Riera», con apellido, como pidió.
+- **Post del piloto** (`piloto-vonage-cuatro-proyectos`): enlaza a la crónica
+  del Demo Day.
+
+### Noticia: crónica del Demo Day con Vonage
+
+#### Añadido
+- **Crónica del Demo Day** (`/noticias/cronica-demo-day-vonage-barcelona-2026`):
+  cómo fue la tarde del 11 de diciembre en AI Campus Barcelona, con las
+  participantes de fuera conectadas por Meet. Lleva el mensaje en vídeo de Lucinda
+  Abberley, los certificados simbólicos y tres testimonios. También los cuatro
+  proyectos con su repositorio y su mentora, la cita de Irina Ichim en el comunicado del
+  Vonage Learning Center con los enlaces de prensa, los créditos de API y la
+  lista de espera.
+- **Testimonios** (`src/data/testimonios.ts`): las nueve respuestas del formulario,
+  cada una con la firma que autorizó (una anónima). Los textos son literales,
+  con solo las erratas corregidas. La crónica cita tres.
+- **Fotos del Demo Day**: portada 1200x630, 4:3 para el carrusel, la galería de
+  Inicio y tres fotos en el post. En la de grupo, los nombres de los
+  certificados van difuminados.
+
+#### Cambiado
+- **Anuncio del Demo Day**: un aviso arriba enlaza a la crónica, y
+  `og:description` y `twitter:description` pasan a pasado.
+- **Portada**: la crónica entra la primera y el anuncio sale de las cinco
+  noticias visibles; la foto de grupo abre la galería.
+
 ### Noticia: Demo Day, «Construyendo con Vonage»
 
 #### Añadido

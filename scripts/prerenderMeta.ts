@@ -20,6 +20,7 @@ import { isPrivateRoute } from "./privateRoutes";
 import { RUTAS_SPA, type RutaMeta } from "./spaRoutesMeta";
 import { colaboradorasHtml, colaboradorasJsonLd } from "./contenidoColaboradoras";
 import { fundadorasJsonLd } from "./fundadoras";
+import { PREMIOS, premioParaJsonLd } from "../src/data/premios";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const DIST_DIR = path.join(ROOT, "dist");
@@ -509,6 +510,8 @@ async function writeSpaRoutes(posts: PostMeta[]): Promise<number> {
  * (ver scripts/contenidoColaboradoras.ts). Y quiénes fundaron el club: la
  * Organization de index.html no lleva `founder`, y la portada es la página que
  * más se lee de FemCoders Club. Va con el mismo `@id`, así que es el mismo nodo.
+ * Con `award`, los premios de src/data/premios.ts (el pie los enseña en todas
+ * las páginas).
  *
  * Escribe sobre dist/index.html, que es la plantilla de los posts, de las rutas
  * de la SPA y del 404.html. Por eso se llama al final, con todo lo demás ya
@@ -522,6 +525,7 @@ async function writePortada(template: string): Promise<void> {
     name: "FemCoders Club",
     url: SITE_URL,
     founder: fundadorasJsonLd(),
+    award: PREMIOS.map(premioParaJsonLd),
   };
   const jsonLd = [colaboradorasJsonLd(), organizacion]
     .map((schema) => `    <script type="application/ld+json">${jsonLdSeguro(schema)}</script>`)
