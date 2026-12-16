@@ -10,6 +10,16 @@
     "tema": "FemCoders Club"
   },
   {
+    "ruta": "/ctrl-ella/como-seguir-aprendiendo-en-tecnologia",
+    "titulo": "Cómo seguir aprendiendo en tecnología sin abrumarte",
+    "descripcion": "Aprende a tu ritmo: qué priorizar en tecnología, cómo construir tu perfil en T, proyectos pequeños para practicar y cómo usar la IA para aprender.",
+    "imagen": "/assets/ctrl-ella/portada-por-defecto.webp",
+    "proporcion": 1.9,
+    "fecha": "2026-12-12",
+    "seccion": "ctrl-ella",
+    "tema": "Ctrl+Ella"
+  },
+  {
     "ruta": "/noticias/demo-day-vonage-barcelona-2026",
     "titulo": "Demo Day: Construyendo con Vonage",
     "descripcion": "El 11 de diciembre, cuatro equipos de FemCoders Club presentaron en AI Campus Barcelona lo que han construido con Vonage. Te lo contamos en la crónica.",
