@@ -5,6 +5,18 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Premio STEM Ecosystem Professional Career
+
+#### Añadido
+- **Premios del club** (`src/data/premios.ts`): una sola lista para todos los
+  sitios que los citan. Por ahora, el de los STEM Awards Barcelona 2026. Los
+  premios de equipos en hackatones no entran.
+- **Pie**: un sello discreto con el premio que enlaza a su noticia.
+- **Datos estructurados**: `award` en la Organization de la portada y de
+  «Quiénes somos».
+- **Quiénes somos**: el premio, entre los datos de la presentación (también en
+  `llms.txt`).
+
 ### Portada: testimonios de la comunidad, con la encuesta
 
 #### Añadido
@@ -15,6 +27,9 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
   foco de teclado dentro, tiene botón de detener y, con «reducir movimiento»,
   arranca detenida. En móvil, un solo bocadillo. Fotos de las participantes
   que la autorizaron, en `public/assets/testimonios/`.
+  Tras la revisión de accesibilidad: el botón va antes que las voces en el
+  árbol, el primer hueco es el último en cambiar, cada firma es el
+  `figcaption` directo de su `figure` y, con zoom al 400 %, el relevo arranca.
 
 #### Cambiado
 - **Encuesta de la comunidad**: en la portada sale de «Conócenos» y pasa a

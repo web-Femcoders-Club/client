@@ -8,6 +8,8 @@
  * una lista de fragmentos: texto, negrita o enlace interno.
  */
 
+import { nombreCorto, PREMIOS } from "../../data/premios";
+
 export type Fragmento =
   string | { negrita: Fragmento[] } | { enlace: string; texto: string };
 
@@ -38,12 +40,14 @@ export const PRESENTACION = {
   /*
    * Datos de la organización. Son los mismos que declara el JSON-LD
    * (scripts/spaRoutesMeta.ts): Google pide que lo que dicen los datos
-   * estructurados también se vea en la página. Cifras como en la portada.
+   * estructurados también se vea en la página. Cifras como en la portada; los
+   * premios, de src/data/premios.ts, como el `award` del JSON-LD.
    */
   datos: [
     "Asociación sin ánimo de lucro nacida en Barcelona en octubre de 2023",
     "más de 1.600 mujeres",
     "más de 40 eventos",
+    ...PREMIOS.map(nombreCorto),
   ],
 };
 
