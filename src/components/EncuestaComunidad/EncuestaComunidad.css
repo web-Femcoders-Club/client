@@ -23,7 +23,7 @@
   font-size: clamp(1.5rem, 2.2vw, 1.9rem);
   line-height: 1.15;
   color: var(--color-text-dark);
-  /* index.css da sombra a todos los h2; en una tarjeta blanca solo emborrona. */
+  /* index.css da sombra a los encabezados (el h2 de /welcome, el h3 de la portada); aquí solo emborrona. */
   text-shadow: none;
 }
 

@@ -21,7 +21,9 @@ interface Hueco {
  * Las voces de un hueco tienen largos parecidos: la tarjeta mide lo que la más
  * larga y así no cambia de tamaño al relevarse. «cima» pide foto.
  *
- * El orden de la lista es el orden en que cambian: se alternan las columnas.
+ * Cambian de uno en uno, del último hueco al primero, así que se alternan las
+ * columnas. El primero, el que se lee antes, es el último en cambiar: quien
+ * llega con un lector no se encuentra la voz cambiada nada más empezar.
  */
 const HUECOS_ANCHO: Hueco[] = [
   { formato: "comillas", ids: ["gabriela-bustamante", "andrea", "ines-salvans"] },
@@ -115,23 +117,22 @@ const Voz: React.FC<{ testimonio: Testimonio; formato: Formato; activa: boolean 
   );
 
   return (
+    // El figcaption, hijo directo y último del figure: así el HTML es válido y
+    // la firma queda asociada a la cita.
     <figure className={`voz voz--${formato}${activa ? " voz--activa" : ""}`}>
-      {formato === "cima" && <Avatar testimonio={testimonio} />}
-      {formato === "lateral" && <Avatar testimonio={testimonio} />}
-      <div className="voz__cuerpo">
-        <blockquote className={`voz__cita${corta ? " voz__cita--corta" : ""}`}>
-          <p>{cita}</p>
-        </blockquote>
-        {formato === "cima" || formato === "lateral" ? (
-          <figcaption className="voz__firma">{firma}</figcaption>
-        ) : (
-          <figcaption className="voz__firma">
-            <Avatar testimonio={testimonio} />
-            <div>{firma}</div>
-          </figcaption>
-        )}
-      </div>
+      {(formato === "cima" || formato === "lateral") && <Avatar testimonio={testimonio} />}
+      <blockquote className={`voz__cita${corta ? " voz__cita--corta" : ""}`}>
+        <p>{cita}</p>
+      </blockquote>
       {formato === "comillas" && <Quote className="voz__comillas" aria-hidden="true" />}
+      {formato === "cima" || formato === "lateral" ? (
+        <figcaption className="voz__firma">{firma}</figcaption>
+      ) : (
+        <figcaption className="voz__firma">
+          <Avatar testimonio={testimonio} />
+          <div>{firma}</div>
+        </figcaption>
+      )}
     </figure>
   );
 };
@@ -162,8 +163,11 @@ const SeccionTestimonios: React.FC = () => {
       setALaVista(true);
       return;
     }
+    // Cuenta como vista en cuanto entra en el 75 % de arriba de la pantalla. Un
+    // umbral relativo a su alto no valdría: con zoom al 400 % la sección mide
+    // varias pantallas y nunca se ve un 25 % de ella.
     const observador = new IntersectionObserver(([entrada]) => setALaVista(entrada.isIntersecting), {
-      threshold: 0.25,
+      rootMargin: "0px 0px -25% 0px",
     });
     observador.observe(elemento);
     return () => observador.disconnect();
@@ -172,8 +176,11 @@ const SeccionTestimonios: React.FC = () => {
   const { girando, avanzando, alternar, pausaAlInteractuar } = useRotacion(
     () => setPaso((p) => p + 1),
     Math.max(SEGUNDOS_ENTRE_CAMBIOS, SEGUNDOS_PARA_LEER / huecos.length) * 1000,
-    aLaVista,
+    true,
     paso,
+    // Fuera de pantalla es una pausa, no una parada: el botón sigue diciendo
+    // «Detener» y vuelve a girar al volver a la sección.
+    !aLaVista,
   );
 
   useEffect(() => {
@@ -183,14 +190,13 @@ const SeccionTestimonios: React.FC = () => {
   }, [paso, avanzando]);
 
   /*
-   * En cada paso cambia un hueco, por turnos. Las veces que ha cambiado el
-   * hueco `h` tras `paso` pasos son ⌊(paso + H − 1 − h) / H⌋.
+   * En cada paso cambia un hueco, por turnos y empezando por el último. Las
+   * veces que ha cambiado el hueco `h` tras `paso` pasos son ⌊(paso + h) / H⌋.
    */
-  const vozActiva = (h: number) =>
-    Math.floor((paso + huecos.length - 1 - h) / huecos.length) % huecos[h].ids.length;
+  const vozActiva = (h: number) => Math.floor((paso + h) / huecos.length) % huecos[h].ids.length;
 
   const pintarHueco = (h: number) => (
-    <div className="testimonios__hueco" key={`${estrecho}-${h}`}>
+    <div className="testimonios__hueco" key={h}>
       {huecos[h].ids.map((id, i) => (
         <Voz key={id} testimonio={buscar(id)} formato={huecos[h].formato} activa={i === vozActiva(h)} />
       ))}
@@ -227,24 +233,25 @@ const SeccionTestimonios: React.FC = () => {
         </div>
 
         <div
-          className={`testimonios__collage${estrecho ? " testimonios__collage--estrecho" : ""}`}
+          className={`testimonios__collage testimonios__collage--${estrecho ? "estrecho" : "ancho"}`}
           id="testimonios-collage"
           {...pausaAlInteractuar}
         >
-          {estrecho ? (
-            <>
-              {pintarHueco(0)}
-              {mandos}
-            </>
-          ) : (
-            // En ancho, el botón cierra la segunda columna, que es la más corta.
-            COLUMNAS_ANCHO.map((columna, c) => (
-              <div className="testimonios__columna" key={columna.join("-")}>
-                {columna.map(pintarHueco)}
-                {c === COLUMNAS_ANCHO.length - 1 && mandos}
-              </div>
-            ))
-          )}
+          {/*
+            El botón va antes que las voces, como pide el patrón de carrusel:
+            quien lee con lector lo encuentra antes que lo que cambia. Y va
+            siempre en el mismo sitio del árbol: si cambiara de padre al cruzar
+            el ancho, React lo montaría de nuevo y quien lo tuviera enfocado
+            perdería el foco. El CSS lo coloca, debajo, en cada modo.
+          */}
+          {mandos}
+          {estrecho
+            ? pintarHueco(0)
+            : COLUMNAS_ANCHO.map((columna) => (
+                <div className="testimonios__columna" key={columna.join("-")}>
+                  {columna.map(pintarHueco)}
+                </div>
+              ))}
         </div>
 
         <div className="testimonios__encuesta">

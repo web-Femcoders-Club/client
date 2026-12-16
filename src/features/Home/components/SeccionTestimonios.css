@@ -14,8 +14,9 @@
  * - ancho (64rem o más): presentación y encuesta a la izquierda, collage de
  *   dos columnas a la derecha;
  * - medio: presentación arriba, collage debajo y la encuesta al final;
- * - estrecho (menos de 40rem, también el zoom al 200 %): un solo bocadillo
- *   (lo decide SeccionTestimonios.tsx) y la encuesta debajo.
+ * - estrecho (menos de 40rem: móviles y zoom al 400 %): un solo bocadillo
+ *   (lo decide SeccionTestimonios.tsx) y la encuesta debajo. Con zoom al
+ *   200 % en un portátil (640 px o más) sigue el collage de dos columnas.
  */
 
 /* Relleno más corto que en otras secciones: la idea es que quepa en una pantalla. */
@@ -79,15 +80,44 @@
 .testimonios__collage {
   grid-area: collage;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: 1.5rem;
   align-items: start;
   min-width: 0;
 }
 
+/*
+ * En ancho, dos columnas y el botón de detener abajo de la segunda, que es la
+ * más corta. Va en la misma celda que ella, alineado al final; el relleno de
+ * abajo de la columna le deja su sitio para que no pise ninguna tarjeta.
+ */
+.testimonios__collage--ancho {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Las columnas también en la fila 1: si no, la segunda saltaría a otra fila al ver su celda ocupada por el botón. */
+.testimonios__collage--ancho > .testimonios__columna {
+  grid-row: 1;
+}
+
+.testimonios__collage--ancho .testimonios__columna + .testimonios__columna {
+  grid-column: 2;
+  padding-bottom: 4.25rem;
+}
+
+.testimonios__collage--ancho .testimonios__mandos {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
 .testimonios__collage--estrecho {
   grid-template-columns: minmax(0, 1fr);
   gap: 0.5rem;
+}
+
+/* En el árbol va antes que las voces (ver el .tsx); en pantalla, debajo. */
+.testimonios__collage--estrecho .testimonios__mandos {
+  order: 1;
 }
 
 .testimonios__columna {
@@ -120,6 +150,8 @@
   grid-area: 1 / 1;
   position: relative;
   display: flex;
+  flex-direction: column;
+  min-width: 0;
   margin: 0;
   opacity: 0;
   visibility: hidden;
@@ -149,14 +181,8 @@
   }
 }
 
-.voz__cuerpo {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  min-width: 0;
-}
-
 .voz__cita {
+  min-width: 0;
   margin: 0;
   padding: 0;
   border: 0;
@@ -304,7 +330,7 @@
 
 /* ---------- Bocadillo: con colita y la firma fuera ---------- */
 
-.voz--bocadillo .voz__cuerpo {
+.voz--bocadillo {
   gap: 1.25rem;
 }
 
@@ -335,14 +361,23 @@
 
 /* ---------- Lateral: la cara a la izquierda ---------- */
 
+/* La foto en su columna; la cita y la firma, una debajo de otra a su lado. */
 .voz--lateral {
-  gap: 1rem;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  gap: 0.65rem 1rem;
   padding: 1.5rem 1.6rem;
 }
 
-.voz--lateral .voz__cuerpo {
-  gap: 0.65rem;
+.voz--lateral .voz__foto {
+  grid-row: 1 / span 2;
+}
+
+.voz--lateral .voz__cita,
+.voz--lateral .voz__firma {
+  grid-column: 2;
 }
 
 .voz--lateral .voz__firma {
