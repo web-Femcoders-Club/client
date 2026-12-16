@@ -12,9 +12,9 @@ import SeccionEsencia from "../components/SeccionEsencia";
 import SeccionConocenos from "../components/SeccionConocenos";
 import SeccionProyectos from "../components/SeccionProyectos";
 import SeccionEmpresas from "../components/SeccionEmpresas";
+import SeccionTestimonios from "../components/SeccionTestimonios";
 import SeccionContacto from "../components/SeccionContacto";
 import CifraAnimada from "../components/CifraAnimada";
-import EncuestaComunidad from "../../../components/EncuestaComunidad/EncuestaComunidad";
 import { ArrowRight, Building2, CalendarDays, Users } from "lucide-react";
 import { CIFRAS_COMUNIDAD } from "../../../data/cifrasComunidad";
 import "./Home.css";
@@ -66,6 +66,11 @@ const HomePage: React.FC = () => {
   const form = useRef<HTMLFormElement | null>(null);
 
   const images = [
+    {
+      src: "/assets/home-images/demo-day-vonage-2026-12-11-grupo.jpg",
+      alt: "Las participantes y mentoras del programa piloto con Vonage, con gorras rosas, sonríen enseñando sus certificados en el Demo Day en AI Campus Barcelona",
+      title: "Demo Day del programa piloto con Vonage — AI Campus Barcelona, 11 de diciembre de 2026",
+    },
     {
       src: "/assets/home-images/mujeres-talento-e-ia-women-talent-and-ai-2026-11-20-068.jpg",
       alt: "La tarta del tercer aniversario, con el logotipo de FemCoders Club y, encima, tres figuritas de mujeres con portátiles junto a las velas encendidas",
@@ -383,17 +388,15 @@ const HomePage: React.FC = () => {
   };
   const newsData: NewsItem[] = [
     {
-      id: "35",
-      title: "Demo Day: Construyendo con Vonage",
+      id: "36",
+      title: "Demo Day: así cerramos nuestro primer programa piloto con Vonage",
       description:
-        "El viernes 11 de diciembre, en AI Campus Barcelona, los cuatro equipos de nuestro programa piloto presentan las aplicaciones que han construido con las APIs de Vonage. Entrada gratuita, con inscripción previa.",
-      // El cartel de AI Campus con los laterales prolongados a 4:3, por el
-      // recorte del carrusel.
-      image: "/assets/noticias/demo-day-vonage-barcelona-2026-home.jpg",
-      imageAlt: "Cartel del Demo Day: Construyendo con Vonage, el viernes 11 de diciembre a las 18:00 en AI Campus Barcelona, con los logotipos de FemCoders Club y Vonage",
-      date: "2 Diciembre 2026",
+        "Cuatro proyectos, una demo en directo, certificados y muchas risas en AI Campus Barcelona: así fue la tarde con la que cerramos seis semanas de código y comunidad.",
+      image: "/assets/noticias/cronica-demo-day-vonage-barcelona-2026-home.jpg",
+      imageAlt: "Las participantes y mentoras del programa piloto, con gorras rosas, sonríen enseñando sus certificados en el Demo Day en AI Campus Barcelona",
+      date: "16 Diciembre 2026",
       category: "Noticias",
-      link: "/noticias/demo-day-vonage-barcelona-2026",
+      link: "/noticias/cronica-demo-day-vonage-barcelona-2026",
     },
     {
       id: "34",
@@ -443,6 +446,21 @@ const HomePage: React.FC = () => {
       date: "7 Noviembre 2026",
       category: "Ctrl+Ella",
       link: "/ctrl-ella/objetivos-smart-metas-plan-crecer-en-tecnologia",
+    },
+    // Fuera de las cinco visibles desde el 16 de diciembre: el evento ya pasó
+    // y la crónica lo enlaza.
+    {
+      id: "35",
+      title: "Demo Day: Construyendo con Vonage",
+      description:
+        "El viernes 11 de diciembre, en AI Campus Barcelona, los cuatro equipos de nuestro programa piloto presentan las aplicaciones que han construido con las APIs de Vonage. Entrada gratuita, con inscripción previa.",
+      // El cartel de AI Campus con los laterales prolongados a 4:3, por el
+      // recorte del carrusel.
+      image: "/assets/noticias/demo-day-vonage-barcelona-2026-home.jpg",
+      imageAlt: "Cartel del Demo Day: Construyendo con Vonage, el viernes 11 de diciembre a las 18:00 en AI Campus Barcelona, con los logotipos de FemCoders Club y Vonage",
+      date: "2 Diciembre 2026",
+      category: "Noticias",
+      link: "/noticias/demo-day-vonage-barcelona-2026",
     },
     // Fuera de las cinco visibles desde el 2 de diciembre: el Demo Day lo
     // enlaza y cuenta lo mismo, más al día. Así la portada no es toda Vonage.
@@ -1003,14 +1021,12 @@ const HomePage: React.FC = () => {
             });
           }, 600);
         }}
-      >
-        {/* Temporal: se quita cuando cierre la encuesta. */}
-        <EncuestaComunidad />
-      </SeccionConocenos>
+      />
 
       <SeccionNoticias noticias={newsData} />
       <SeccionProyectos />
       <SeccionEmpresas />
+      <SeccionTestimonios />
       <SeccionContacto>
           <div
             className="form-container"

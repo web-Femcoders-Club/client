@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ExternalLink } from "lucide-react";
+import { ArrowRight, Award, ExternalLink } from "lucide-react";
 import { VIDEO_COMUNIDAD } from "../videoComunidad";
 import { PRESENTACION } from "../contenido";
+import { PREMIOS } from "../../../data/premios";
 import TextoRico from "./TextoRico";
 import "./SeccionPresentacion.css";
 
@@ -39,6 +40,19 @@ const SeccionPresentacion: React.FC = () => (
             <li key={dato}>{dato}</li>
           ))}
         </ul>
+        {/* Cada premio, como sello que enlaza a su noticia (es el `award` del JSON-LD). */}
+        {PREMIOS.map((premio) => (
+          <Link key={premio.noticia} to={premio.noticia} className="presentacion__premio">
+            <div className="fc-disco fc-disco--naranja presentacion__premio-disco" aria-hidden="true">
+              <Award />
+            </div>
+            <div className="presentacion__premio-texto">
+              <strong>Premio {premio.nombre}</strong>
+              <span className="fc-solo-lector">, </span>
+              <small>{premio.certamen}</small>
+            </div>
+          </Link>
+        ))}
         <div className="presentacion__botones">
           <Link to="/eventos" className="fc-boton fc-boton--noche">
             Ver eventos

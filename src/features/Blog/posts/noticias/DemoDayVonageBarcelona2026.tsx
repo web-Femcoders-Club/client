@@ -18,7 +18,10 @@ import { articleSchema } from "../../components/articleSchema";
  * - La portada es el cartel de AI Campus con los laterales prolongados para
  *   llegar a 1200x630; no lleva IA.
  *
- * Después del evento: añadir un aviso arriba que enlace a la crónica.
+ * El evento ya se celebró: el aviso del principio enlaza a la crónica
+ * (/noticias/cronica-demo-day-vonage-barcelona-2026) y og:description y
+ * twitter:description, que es lo que leen los bots sin JS, van en pasado. El
+ * resto se queda como se publicó.
  */
 
 const RUTA = "/noticias/demo-day-vonage-barcelona-2026";
@@ -127,7 +130,7 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
       <meta property="og:title" content="Demo Day: Construyendo con Vonage" />
       <meta
         property="og:description"
-        content="Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita."
+        content="El 11 de diciembre, cuatro equipos de FemCoders Club presentaron en AI Campus Barcelona lo que han construido con Vonage. Te lo contamos en la crónica."
       />
       <meta property="og:url" content="https://www.femcodersclub.com/noticias/demo-day-vonage-barcelona-2026" />
       <meta
@@ -144,7 +147,7 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
       <meta name="twitter:title" content="Demo Day: Construyendo con Vonage" />
       <meta
         name="twitter:description"
-        content="Seis semanas, cuatro proyectos y una tarde para celebrarlo en comunidad. Viernes 11 de diciembre de 2026, a las 18:00, en AI Campus Barcelona. Entrada gratuita."
+        content="El 11 de diciembre, cuatro equipos de FemCoders Club presentaron en AI Campus Barcelona lo que han construido con Vonage. Te lo contamos en la crónica."
       />
       <meta
         name="twitter:image"
@@ -229,6 +232,14 @@ const DemoDayVonageBarcelona2026: React.FC = () => (
       idComentarios={63}
       entradilla={
         <>
+          <p>
+            <strong>El Demo Day ya se celebró.</strong> Te contamos cómo fue la tarde, con fotos y
+            con lo que nos han contado las participantes, en{" "}
+            <Link to="/noticias/cronica-demo-day-vonage-barcelona-2026">
+              la crónica del Demo Day
+            </Link>
+            .
+          </p>
           <p>
             El viernes 11 de diciembre de 2026 celebramos en{" "}
             <a href={WEB_AI_CAMPUS} target="_blank" rel="noopener noreferrer">

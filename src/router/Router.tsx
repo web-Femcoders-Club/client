@@ -234,6 +234,9 @@ const TercerAniversarioFemCodersClub = lazy(
 const DemoDayVonageBarcelona2026 = lazy(
   () => import("../features/Blog/posts/noticias/DemoDayVonageBarcelona2026")
 );
+const CronicaDemoDayVonageBarcelona2026 = lazy(
+  () => import("../features/Blog/posts/noticias/CronicaDemoDayVonageBarcelona2026")
+);
 const SentidoDePertenencia = lazy(
   () => import("../features/Blog/posts/ctrl-ella/SentidoDePertenencia")
 );
@@ -1059,6 +1062,16 @@ const RouterComponent: React.FC = () => {
               <Layout>
                 <Suspense fallback={<Loader />}>
                   <DemoDayVonageBarcelona2026 />
+                </Suspense>
+              </Layout>
+            }
+          />
+          <Route
+            path="/noticias/cronica-demo-day-vonage-barcelona-2026"
+            element={
+              <Layout>
+                <Suspense fallback={<Loader />}>
+                  <CronicaDemoDayVonageBarcelona2026 />
                 </Suspense>
               </Layout>
             }

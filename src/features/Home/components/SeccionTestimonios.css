@@ -1,0 +1,386 @@
+/*
+ * Testimonios de la portada, con la encuesta de la comunidad.
+ *
+ * Fondo `bg4` (src/index.css): empalma con el lavanda en que acaba «Empresas»
+ * (bg3) y termina en blanco antes del azul de Contacto. Piezas compartidas
+ * (src/styles/rediseno.css): `fc-manchas`, `fc-antetitulo`,
+ * `fc-titulo-seccion`, `fc-boton-redondo` (en BotonRotacion). La encuesta
+ * trae sus estilos (EncuestaComunidad.css, variante «voz»).
+ *
+ * Contrastes sobre blanco: texto #2a2170 (13,55:1) y violeta #4737bb
+ * (8,29:1), AAA los dos. Las comillas grandes son decorativas.
+ *
+ * Disposición:
+ * - ancho (64rem o más): presentación y encuesta a la izquierda, collage de
+ *   dos columnas a la derecha;
+ * - medio: presentación arriba, collage debajo y la encuesta al final;
+ * - estrecho (menos de 40rem de ancho o de 30rem de alto: móviles en vertical
+ *   y en horizontal, zoom al 200 % y al 400 %): un solo bocadillo (lo decide
+ *   SeccionTestimonios.tsx) y la encuesta debajo.
+ */
+
+/* Relleno más corto que en otras secciones: la idea es que quepa en una pantalla. */
+.testimonios {
+  padding: clamp(2rem, 3vw, 3.25rem) 16px;
+}
+
+.testimonios__contenedor {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-areas:
+    "intro"
+    "collage"
+    "encuesta";
+  gap: clamp(1.6rem, 3vw, 2.4rem);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+@media (min-width: 64rem) {
+  .testimonios__contenedor {
+    grid-template-columns: minmax(0, 24rem) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "intro collage"
+      "encuesta collage";
+    column-gap: clamp(2.5rem, 4.5vw, 4rem);
+  }
+
+  .testimonios__encuesta {
+    align-self: end;
+  }
+}
+
+.testimonios__intro {
+  grid-area: intro;
+  min-width: 0;
+}
+
+.testimonios__titulo {
+  margin: 0.6rem 0 0;
+}
+
+.testimonios__entradilla {
+  max-width: 40rem;
+  margin: 0.8rem 0 0;
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text-dark);
+}
+
+.testimonios__encuesta {
+  grid-area: encuesta;
+  min-width: 0;
+}
+
+/* ---------- Collage ---------- */
+
+.testimonios__collage {
+  grid-area: collage;
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+  min-width: 0;
+}
+
+/*
+ * En ancho, dos columnas y el botón de detener abajo de la segunda. Va en la
+ * misma celda que ella, alineado al final; el relleno de abajo de la columna
+ * (el botón, 2.75rem, y un respiro) le deja sitio para que no pise ninguna
+ * tarjeta. Ese relleno la hace la columna más alta: no lo agrandes.
+ */
+.testimonios__collage--ancho {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Las columnas también en la fila 1: si no, la segunda saltaría a otra fila al ver su celda ocupada por el botón. */
+.testimonios__collage--ancho > .testimonios__columna {
+  grid-row: 1;
+}
+
+.testimonios__collage--ancho .testimonios__columna + .testimonios__columna {
+  grid-column: 2;
+  padding-bottom: 3.5rem;
+}
+
+.testimonios__collage--ancho .testimonios__mandos {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
+.testimonios__collage--estrecho {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+/* En el árbol va antes que las voces (ver el .tsx); en pantalla, debajo. */
+.testimonios__collage--estrecho .testimonios__mandos {
+  order: 1;
+}
+
+.testimonios__columna {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+/* La segunda columna, un poco más baja: el collage no queda en rejilla. */
+.testimonios__columna + .testimonios__columna {
+  padding-top: 0.75rem;
+}
+
+.testimonios__mandos {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/*
+ * Todas las voces de un hueco ocupan la misma celda: el hueco mide lo que la
+ * más larga y no cambia de tamaño al relevarse. Solo la activa se ve; las
+ * demás quedan ocultas también para el lector (visibility).
+ */
+.testimonios__hueco {
+  display: grid;
+}
+
+.voz {
+  grid-area: 1 / 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.25rem);
+  /* Fundido largo y suave: la que se va y la que llega se cruzan. */
+  transition:
+    opacity 1.8s ease-in-out,
+    transform 1.8s ease-in-out,
+    visibility 0s linear 1.8s;
+}
+
+.voz--activa {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity 1.8s ease-in-out 0.6s,
+    transform 1.8s ease-in-out 0.6s,
+    visibility 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voz,
+  .voz--activa {
+    transform: none;
+    transition: none;
+  }
+}
+
+.voz__cita {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.voz__cita p {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--color-text-dark);
+}
+
+/* Una frase muy corta («Ha sido un reto.») se lee como titular. */
+.voz__cita--corta p {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.voz__firma {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.voz__nombre {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-text-dark);
+}
+
+.voz__rol {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: var(--color-secondary);
+}
+
+.voz__foto {
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 4px 5px 12px rgba(71, 55, 187, 0.22);
+}
+
+.voz__foto--iniciales {
+  display: grid;
+  place-items: center;
+  background: var(--color-lavanda-medio);
+  /* 11,29:1 sobre --color-lavanda-medio */
+  color: var(--color-text-dark);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.voz__foto--iniciales svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  color: var(--color-lila);
+}
+
+/* La tarjeta blanca, con la luz y la sombra del neumorfismo de la web. */
+.voz--comillas,
+.voz--cima,
+.voz--lateral,
+.voz--bocadillo .voz__cita {
+  border-radius: 1.4rem;
+  background: #fff;
+  box-shadow:
+    -6px -6px 14px rgba(255, 255, 255, 0.9),
+    8px 10px 22px rgba(71, 55, 187, 0.13);
+}
+
+/* ---------- Comillas: comillas grandes abajo a la derecha ---------- */
+
+.voz--comillas {
+  padding: 1.5rem 1.6rem;
+}
+
+.voz--comillas .voz__cita {
+  margin-block: auto;
+}
+
+.voz--comillas .voz__firma {
+  margin-top: 1.1rem;
+  padding-right: 3.2rem;
+}
+
+.voz__comillas {
+  position: absolute;
+  right: 1.3rem;
+  bottom: 1.2rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  color: var(--color-secondary);
+  stroke-width: 2.5;
+}
+
+/* ---------- Cima: la cara asoma por arriba ---------- */
+
+.voz--cima {
+  margin-top: 2.25rem;
+  padding: 2.9rem 1.6rem 1.5rem;
+  text-align: center;
+}
+
+.voz--cima .voz__foto {
+  position: absolute;
+  top: -2.25rem;
+  left: 50%;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-width: 4px;
+  transform: translateX(-50%);
+}
+
+.voz--cima .voz__cita {
+  margin-block: auto;
+}
+
+.voz--cima .voz__firma {
+  flex-direction: column;
+  gap: 0;
+  margin-top: 0.9rem;
+}
+
+.voz--cima .voz__firma::before {
+  content: "";
+  width: 1.75rem;
+  height: 2px;
+  margin-bottom: 0.75rem;
+  background: var(--color-primary);
+}
+
+/* ---------- Bocadillo: con colita y la firma fuera ---------- */
+
+.voz--bocadillo {
+  gap: 1.25rem;
+}
+
+.voz--bocadillo .voz__cita {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 1.4rem 1.6rem;
+}
+
+.voz--bocadillo .voz__cita::after {
+  content: "";
+  position: absolute;
+  left: 2.3rem;
+  bottom: -0.7rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 0 0 0.4rem 0;
+  background: #fff;
+  box-shadow: 6px 6px 10px rgba(71, 55, 187, 0.08);
+  transform: rotate(45deg);
+}
+
+.voz--bocadillo .voz__firma {
+  padding-left: 1.2rem;
+}
+
+/* ---------- Lateral: la cara a la izquierda ---------- */
+
+/* La foto en su columna; la cita y la firma, una debajo de otra a su lado. */
+.voz--lateral {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  gap: 0.65rem 1rem;
+  padding: 1.5rem 1.6rem;
+}
+
+.voz--lateral .voz__foto {
+  grid-row: 1 / span 2;
+}
+
+.voz--lateral .voz__cita,
+.voz--lateral .voz__firma {
+  grid-column: 2;
+}
+
+.voz--lateral .voz__firma {
+  display: block;
+}
