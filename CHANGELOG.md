@@ -5,6 +5,26 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Portada: testimonios de la comunidad, con la encuesta
+
+#### Añadido
+- **Sección de testimonios** (`SeccionTestimonios`): un collage de bocadillos
+  entre Empresas y Contacto que cabe en una pantalla. Cuatro huecos con
+  formatos distintos van relevando las nueve voces con un fundido lento, de una
+  en una y solo con la sección a la vista. Se para con el ratón encima o el
+  foco de teclado dentro, tiene botón de detener y, con «reducir movimiento»,
+  arranca detenida. En móvil, un solo bocadillo. Fotos de las participantes
+  que la autorizaron, en `public/assets/testimonios/`.
+
+#### Cambiado
+- **Encuesta de la comunidad**: en la portada sale de «Conócenos» y pasa a
+  esta sección como el bocadillo «Tú» (variante `voz` de `EncuestaComunidad`).
+  En /welcome sigue igual.
+- **Testimonios** (`src/data/testimonios.ts`): fotos, frases destacadas y
+  «Alba Riera», con apellido, como pidió.
+- **Post del piloto** (`piloto-vonage-cuatro-proyectos`): enlaza a la crónica
+  del Demo Day.
+
 ### Noticia: crónica del Demo Day con Vonage
 
 #### Añadido
@@ -17,8 +37,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
   lista de espera.
 - **Testimonios** (`src/data/testimonios.ts`): las nueve respuestas del formulario,
   cada una con la firma que autorizó (una anónima). Los textos son literales,
-  con solo las erratas corregidas. La crónica cita tres; la sección de la
-  portada vendrá después.
+  con solo las erratas corregidas. La crónica cita tres.
 - **Fotos del Demo Day**: portada 1200x630, 4:3 para el carrusel, la galería de
   Inicio y tres fotos en el post. En la de grupo, los nombres de los
   certificados van difuminados.

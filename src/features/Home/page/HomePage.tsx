@@ -12,9 +12,9 @@ import SeccionEsencia from "../components/SeccionEsencia";
 import SeccionConocenos from "../components/SeccionConocenos";
 import SeccionProyectos from "../components/SeccionProyectos";
 import SeccionEmpresas from "../components/SeccionEmpresas";
+import SeccionTestimonios from "../components/SeccionTestimonios";
 import SeccionContacto from "../components/SeccionContacto";
 import CifraAnimada from "../components/CifraAnimada";
-import EncuestaComunidad from "../../../components/EncuestaComunidad/EncuestaComunidad";
 import { ArrowRight, Building2, CalendarDays, Users } from "lucide-react";
 import { CIFRAS_COMUNIDAD } from "../../../data/cifrasComunidad";
 import "./Home.css";
@@ -1021,14 +1021,12 @@ const HomePage: React.FC = () => {
             });
           }, 600);
         }}
-      >
-        {/* Temporal: se quita cuando cierre la encuesta. */}
-        <EncuestaComunidad />
-      </SeccionConocenos>
+      />
 
       <SeccionNoticias noticias={newsData} />
       <SeccionProyectos />
       <SeccionEmpresas />
+      <SeccionTestimonios />
       <SeccionContacto>
           <div
             className="form-container"

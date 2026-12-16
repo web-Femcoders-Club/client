@@ -40,6 +40,75 @@
   display: flex;
 }
 
+/* ---------- Variante «voz»: el bocadillo vacío de la portada ---------- */
+
+/*
+ * Junto a los testimonios: borde discontinuo violeta (8,29:1 sobre blanco),
+ * fondo blanco translúcido sobre el lavanda y una colita como la de los
+ * bocadillos de las voces. El disco «Tú» es naranja oscuro sobre melocotón
+ * (7,41:1), como `fc-disco--naranja`.
+ */
+.encuesta--voz {
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: clamp(1.2rem, 2vw, 1.6rem);
+  border: 2px dashed var(--color-secondary);
+  border-radius: 1.4rem;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.encuesta--voz::after {
+  content: "";
+  position: absolute;
+  left: 2.75rem;
+  bottom: -0.75rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: #f6f3ff;
+  border-right: 2px dashed var(--color-secondary);
+  border-bottom: 2px dashed var(--color-secondary);
+  transform: rotate(45deg);
+}
+
+.encuesta--voz .encuesta__texto {
+  flex: none;
+  width: 100%;
+}
+
+.encuesta__cabecera {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.encuesta__tu {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--color-melocoton);
+  color: var(--color-primary-oscuro);
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.encuesta--voz .encuesta__titulo {
+  margin: 0.25rem 0 0;
+  font-size: clamp(1.3rem, 1.8vw, 1.5rem);
+}
+
+/* #2a2170 sobre el blanco translúcido (casi blanco): más de 12:1, AAA. */
+.encuesta--voz .encuesta__parrafo {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  color: var(--color-text-dark);
+}
+
 @media (max-width: 600px) {
   .encuesta__accion,
   .encuesta__accion .fc-boton {
