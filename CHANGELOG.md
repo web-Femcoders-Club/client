@@ -47,7 +47,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
   cómo fue la tarde del 11 de diciembre en AI Campus Barcelona, con las
   participantes de fuera conectadas por Meet. Lleva el mensaje en vídeo de Lucinda
   Abberley, los certificados simbólicos y tres testimonios. También los cuatro
-  proyectos con su repositorio, la cita de Irina Ichim en el comunicado del
+  proyectos con su repositorio y su mentora, la cita de Irina Ichim en el comunicado del
   Vonage Learning Center con los enlaces de prensa, los créditos de API y la
   lista de espera.
 - **Testimonios** (`src/data/testimonios.ts`): las nueve respuestas del formulario,

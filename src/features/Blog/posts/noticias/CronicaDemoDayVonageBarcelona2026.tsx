@@ -16,7 +16,7 @@ import { testimoniosDestacados } from "../../../../data/testimonios";
  *   los nombres de los certificados van difuminados, porque varias pidieron
  *   aparecer sin apellidos o sin identificarse en sus testimonios. Los
  *   certificados son simbólicos y el texto lo dice.
- * - La cita de Irina es la del comunicado de Vonage del 8 de diciembre,
+ * - La cita de Irina es la del comunicado de Vonage del 9 de diciembre,
  *   traducida; el original en inglés se enlaza.
  * - Los testimonios salen de src/data/testimonios.ts, con la firma que cada
  *   una autorizó. Aquí solo van las frases destacadas.
@@ -49,11 +49,28 @@ const PRENSA = [
   },
 ];
 
+// Mentoras: las mismas que en el anuncio del Demo Day y en el post de los equipos.
 const PROYECTOS = [
-  { nombre: "Recepcionista virtual de voz para restaurantes", repositorio: "restaurant-receptionist" },
-  { nombre: "Asistente de atención al cliente para tiendas de moda", repositorio: "customer-support-logistics" },
-  { nombre: "Visitas inmobiliarias seguras", repositorio: "secure-property-viewing" },
-  { nombre: "Asistencia por vídeo para averías del hogar", repositorio: "homefix-connect" },
+  {
+    nombre: "Recepcionista virtual de voz para restaurantes",
+    mentora: "Gabriela Bustamante",
+    repositorio: "restaurant-receptionist",
+  },
+  {
+    nombre: "Asistente de atención al cliente para tiendas de moda",
+    mentora: "Elvia Benedith",
+    repositorio: "customer-support-logistics",
+  },
+  {
+    nombre: "Peephole: visitas inmobiliarias seguras",
+    mentora: "Irina Ichim",
+    repositorio: "secure-property-viewing",
+  },
+  {
+    nombre: "Asistencia por vídeo para averías del hogar",
+    mentora: "Mariellys Soto",
+    repositorio: "homefix-connect",
+  },
 ];
 
 const TESTIMONIOS = testimoniosDestacados(["violeta", "kat-leverton", "gabriela-bustamante"]);
@@ -164,14 +181,15 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
             el Demo Day con el que cerramos nuestro primer programa piloto con Vonage. Durante seis
             semanas, cuatro equipos de la comunidad, cada uno con una mentora como{" "}
             <em>tech lead</em>, han desarrollado aplicaciones con las APIs de Vonage, y esa tarde
-            las presentaron ante todas las que nos acompañasteis. Hubo demos, una de ellas en
-            directo, picoteo, certificados simbólicos y gorras para las chicas, y nos reímos mucho.
+            las presentaron ante todas las personas que nos acompañaron. Hubo demos, una de ellas
+            en directo, picoteo, certificados simbólicos y gorras para las participantes, y nos
+            reímos mucho.
           </p>
           <p>
-            En esta crónica te contamos cómo fue la tarde, qué construyeron los equipos y dónde
-            puedes ver su código. Si te apetece aprender con las mismas herramientas, al final
-            encontrarás el Learning Center de Vonage, abierto a todo el mundo, y los créditos de API
-            que tienes por formar parte de la comunidad.
+            En esta crónica os contamos cómo fue la tarde, qué construyeron los equipos y dónde
+            podéis ver su código. Si os apetece aprender con las mismas herramientas, al final
+            encontraréis el Learning Center de Vonage, abierto a todo el mundo, y los créditos de
+            API que tenéis por formar parte de la comunidad.
           </p>
           <p>
             La semana llegó, además, con otra alegría: Vonage incluyó las palabras de nuestra
@@ -190,7 +208,7 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
           para que las compañeras que no podían venir vivieran la tarde con nosotras en directo.
         </p>
         <p>
-          Las propias chicas fueron las protagonistas. Contaron cómo se habían sentido durante el
+          Las participantes fueron las protagonistas. Contaron cómo se habían sentido durante el
           programa y nos hablaron de sus proyectos, y después los mostramos los cuatro, uno detrás
           de otro. Hasta nos animamos con una demo en directo, para ver una de las aplicaciones
           funcionando delante de todas.
@@ -245,14 +263,13 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
         <p>
           Cada equipo partió de una situación cotidiana para pensar cómo la voz, los mensajes, la
           verificación y el vídeo pueden ahorrar tiempo y dar confianza a las personas implicadas.
-          Si quieres conocerlos con más detalle, con las APIs que usa cada uno y sus mentoras, te
-          los presentamos en{" "}
-          <Link to="/noticias/demo-day-vonage-barcelona-2026">el anuncio del Demo Day</Link>. El
+          Si queréis conocerlos con más detalle, con las APIs que usa cada uno, os los presentamos
+          en <Link to="/noticias/demo-day-vonage-barcelona-2026">el anuncio del Demo Day</Link>. El
           código está en{" "}
           <a href={REPOSITORIOS} target="_blank" rel="noopener noreferrer">
             la organización del programa en GitHub
           </a>
-          , por si te apetece echarle un vistazo o aprender de cómo lo han resuelto:
+          , por si os apetece echarle un vistazo o aprender de cómo lo han resuelto:
         </p>
         <ul>
           {PROYECTOS.map((p) => (
@@ -260,11 +277,12 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
               <a href={`${REPOSITORIOS}/${p.repositorio}`} target="_blank" rel="noopener noreferrer">
                 {p.nombre}
               </a>
+              , con {p.mentora} como mentora.
             </li>
           ))}
         </ul>
         <p>
-          Y si quieres ver cómo empezó todo, en{" "}
+          Y si queréis ver cómo empezó todo, en{" "}
           <Link to="/noticias/vonage-community-partnership-program">
             nuestra entrada en el Vonage Community Partnership Program
           </Link>{" "}
@@ -274,15 +292,15 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
           <Link to="/noticias/piloto-vonage-cuatro-proyectos">
             Construimos juntas: el piloto con Vonage
           </Link>{" "}
-          te presentamos a los equipos.
+          os presentamos a los equipos.
         </p>
       </SeccionPost>
 
       <SeccionPost titulo="El piloto, en el lanzamiento del Learning Center de Vonage" id="learning-center">
         <p>
-          El 8 de diciembre, Vonage presentó su nuevo Learning Center, con once itinerarios de
+          El 9 de diciembre, Vonage presentó su nuevo Learning Center, con once itinerarios de
           aprendizaje que llevan de los primeros pasos con sus APIs a una aplicación que funciona,
-          y que terminan con un certificado que puedes descargar o compartir en LinkedIn. En el
+          y que terminan con un certificado que se puede descargar o compartir en LinkedIn. En el
           comunicado oficial incluyó las palabras de{" "}
           <a href={WEB_IRINA} target="_blank" rel="noopener noreferrer">
             Irina Ichim
@@ -310,7 +328,7 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
         </blockquote>
         <p>
           Nos hace mucha ilusión que una experiencia nacida dentro de la comunidad llegue también a
-          medios internacionales. Estos son los sitios donde puedes leer el comunicado completo, en
+          medios internacionales. Estos son los sitios donde podéis leer el comunicado completo, en
           inglés:
         </p>
         <ul>
@@ -324,40 +342,40 @@ const CronicaDemoDayVonageBarcelona2026: React.FC = () => (
         </ul>
       </SeccionPost>
 
-      <SeccionPost titulo="Aprende con las mismas herramientas" id="aprende">
+      <SeccionPost titulo="Para aprender con las mismas herramientas" id="aprende">
         <p>
-          Si te pica la curiosidad por descubrir qué puedes construir con las APIs de Vonage, te
+          Si os pica la curiosidad por descubrir qué podéis construir con las APIs de Vonage, os
           animamos a explorar{" "}
           <a href={LEARNING_CENTER} target="_blank" rel="noopener noreferrer">
             el Vonage Learning Center
           </a>
-          . Está abierto a todo el mundo, sus itinerarios son prácticos y al completarlos recibes
+          . Está abierto a todo el mundo, sus itinerarios son prácticos y al completarlos se recibe
           un certificado.
         </p>
         <p>
-          Además, por formar parte de la comunidad puedes acceder a créditos de API para tus
-          propios proyectos. Encontrarás el código promocional en tu página de bienvenida, una vez
-          que te <Link to="/register">registres en FemCoders Club</Link> o{" "}
-          <Link to="/login">inicies sesión</Link>, y podrás usarlo al crear tu cuenta de Vonage
-          desde{" "}
+          Además, por formar parte de la comunidad podéis acceder a créditos de API para vuestros
+          propios proyectos. Encontraréis el código promocional en vuestra página de bienvenida,
+          una vez que os <Link to="/register">registréis en FemCoders Club</Link> o{" "}
+          <Link to="/login">iniciéis sesión</Link>, y podréis usarlo al crear vuestra cuenta de
+          Vonage desde{" "}
           <a href={REGISTRO_VONAGE} target="_blank" rel="noopener noreferrer">
             el registro de Vonage para FemCoders Club
           </a>
-          . Si necesitas ayuda o tienes alguna duda por el camino, estamos por aquí.
+          . Si necesitáis ayuda o tenéis alguna duda por el camino, estamos por aquí.
         </p>
       </SeccionPost>
 
       <SeccionPost titulo="¿Habrá más proyectos?" id="proximos-proyectos">
         <p>
           Fue una de las preguntas que más se repitieron esa tarde, y nos encantó escucharla. Os
-          contamos lo mismo que allí: estad atentas, porque estamos preparando cositas para el año
-          que viene.
+          contamos lo mismo que allí: estamos preparando nuevos proyectos para el año que viene.
         </p>
         <p>
-          Si te gustaría participar en los próximos proyectos de la comunidad,{" "}
-          <Link to="/register">regístrate en FemCoders Club</Link> y apúntate a la lista de espera
-          desde tu página de bienvenida. Si ya tienes cuenta, <Link to="/login">inicia sesión</Link>{" "}
-          y la encontrarás allí. Así serás de las primeras en enterarte cuando abramos el siguiente.
+          Si os apetece participar en los próximos proyectos de la comunidad,{" "}
+          <Link to="/register">registraos en FemCoders Club</Link> y apuntaos a la lista de espera
+          desde vuestra página de bienvenida. Si ya tenéis cuenta,{" "}
+          <Link to="/login">iniciad sesión</Link> y la encontraréis allí. Así os enteraréis antes
+          que nadie cuando abramos el siguiente.
         </p>
       </SeccionPost>
 
