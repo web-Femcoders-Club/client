@@ -65,7 +65,9 @@ const SEGUNDOS_PARA_LEER = 16;
 /** El primer relevo llega antes, para que se note que las voces cambian. */
 const SEGUNDOS_PRIMER_CAMBIO = 3;
 
-const ESTRECHO = "(max-width: 39.99rem)";
+// Estrecho también en pantallas bajas (móvil en horizontal, zoom al 200 % en
+// un portátil): con dos columnas, la tarjeta más alta no cabe bajo la cabecera.
+const ESTRECHO = "(max-width: 39.99rem), (max-height: 30rem)";
 
 const suscribirEstrecho = (aviso: () => void) => {
   const consulta = window.matchMedia(ESTRECHO);

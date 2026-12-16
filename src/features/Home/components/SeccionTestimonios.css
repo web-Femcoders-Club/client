@@ -14,14 +14,14 @@
  * - ancho (64rem o más): presentación y encuesta a la izquierda, collage de
  *   dos columnas a la derecha;
  * - medio: presentación arriba, collage debajo y la encuesta al final;
- * - estrecho (menos de 40rem: móviles y zoom al 400 %): un solo bocadillo
- *   (lo decide SeccionTestimonios.tsx) y la encuesta debajo. Con zoom al
- *   200 % en un portátil (640 px o más) sigue el collage de dos columnas.
+ * - estrecho (menos de 40rem de ancho o de 30rem de alto: móviles en vertical
+ *   y en horizontal, zoom al 200 % y al 400 %): un solo bocadillo (lo decide
+ *   SeccionTestimonios.tsx) y la encuesta debajo.
  */
 
 /* Relleno más corto que en otras secciones: la idea es que quepa en una pantalla. */
 .testimonios {
-  padding: clamp(2.5rem, 4vw, 3.25rem) 16px;
+  padding: clamp(2rem, 3vw, 3.25rem) 16px;
 }
 
 .testimonios__contenedor {
@@ -86,9 +86,10 @@
 }
 
 /*
- * En ancho, dos columnas y el botón de detener abajo de la segunda, que es la
- * más corta. Va en la misma celda que ella, alineado al final; el relleno de
- * abajo de la columna le deja su sitio para que no pise ninguna tarjeta.
+ * En ancho, dos columnas y el botón de detener abajo de la segunda. Va en la
+ * misma celda que ella, alineado al final; el relleno de abajo de la columna
+ * (el botón, 2.75rem, y un respiro) le deja sitio para que no pise ninguna
+ * tarjeta. Ese relleno la hace la columna más alta: no lo agrandes.
  */
 .testimonios__collage--ancho {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -101,7 +102,7 @@
 
 .testimonios__collage--ancho .testimonios__columna + .testimonios__columna {
   grid-column: 2;
-  padding-bottom: 4.25rem;
+  padding-bottom: 3.5rem;
 }
 
 .testimonios__collage--ancho .testimonios__mandos {
