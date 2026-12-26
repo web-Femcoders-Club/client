@@ -32,6 +32,8 @@ import { DESCRIPCION_EQUIPO, TITULO_PAGINA_EQUIPO } from "../src/features/Team/c
 import { codigoConductaHtml } from "./contenidoCodigoConducta";
 import { META_CODIGO } from "../src/features/CodigoConducta/contenido";
 import { META_REGISTRO } from "../src/features/User/contenido";
+import { DESCRIPCION_EVENTOS } from "../src/features/Events/contenido";
+import { CIFRAS_COMUNIDAD, conMiles } from "../src/data/cifrasComunidad";
 import { PREMIOS, premioParaJsonLd } from "../src/data/premios";
 import type { PostSection } from "./postsIndex";
 
@@ -126,8 +128,7 @@ export const RUTAS_SPA: Record<string, RutaMeta> = {
   "/eventos": {
     // Copiado de EventsPage.tsx. El título coincide con el h1 y cabe sin cortarse.
     title: "Eventos para mujeres en tecnología | FemCoders Club",
-    description:
-      "Charlas, talleres, encuentros y networking sobre tecnología, IA y desarrollo profesional, presenciales en Barcelona y online. Más de 40 eventos de FemCoders Club.",
+    description: DESCRIPCION_EVENTOS,
     // Textos de src/features/Events/contenido.ts y eventos de la base de datos.
     contenidoHtml: async () => eventosHtml(await obtenerEventos()),
     imagen: {
@@ -182,7 +183,7 @@ export const RUTAS_SPA: Record<string, RutaMeta> = {
         url: SITIO,
         logo: urlAbsoluta("/FemCodersClubLogo.png"),
         description:
-          "Comunidad y asociación registrada que empodera a mujeres en el sector tecnológico, cerrando la brecha de género digital. Fundada en Barcelona en octubre de 2023, con más de 1.600 miembros y más de 40 eventos organizados.",
+          `Comunidad y asociación registrada que empodera a mujeres en el sector tecnológico, cerrando la brecha de género digital. Fundada en Barcelona en octubre de 2023, con más de ${conMiles(CIFRAS_COMUNIDAD.mujeres)} miembros y ${CIFRAS_COMUNIDAD.eventos} eventos organizados.`,
         foundingDate: "2023-10-24",
         email: "info@femcodersclub.com",
         address: {

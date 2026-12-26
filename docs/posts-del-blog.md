@@ -53,6 +53,7 @@ imagen los lee del `<Helmet>` a través del índice: no se repiten en el post.
 | El resultado en vivo de un ejemplo de CSS     | `DemoPost` + `.post-demo__caja`           |
 | La respuesta plegada de un ejercicio          | `RespuestaPost resumen?`                  |
 | Un vídeo propio (.mp4), con versión móvil     | `VideoPost src srcMovil? poster? descripcion subtitulos?` |
+| Un vídeo como portada, en vez de la imagen    | `videoPortada` en `PlantillaPost` (la `og:image` es su imagen fija) |
 | Varias ideas cortas, herramientas, recursos   | `TarjetasPost tarjetas columnas?`         |
 | Lo que sí, lo que no, o preguntas             | `ListaMarcadaPost titulo tipo`            |
 | Un plan por etapas                            | `PasosPost pasos`                         |

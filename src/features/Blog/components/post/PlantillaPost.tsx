@@ -5,7 +5,7 @@ import OptimizedImage from "../../../../components/OptimizedImage";
 import CommentsSection from "../CommentsSection";
 import ShareButtons from "../ShareButtons";
 import TarjetaPost from "../TarjetaPost";
-import { NotaPost } from "./PiezasPost";
+import { NotaPost, VideoPost, type VideoPostProps } from "./PiezasPost";
 import { NEWSLETTER_CTRL_ELLA, POSTS_DEL_BLOG, type PostDelBlog } from "../../postsDelBlog";
 import "./Post.css";
 
@@ -31,6 +31,11 @@ type PlantillaPostProps = {
    * art. 50). El índice del blog lo lee de aquí para marcar las tarjetas.
    */
   portadaConIA?: boolean;
+  /**
+   * Un vídeo en lugar de la imagen de portada. La og:image sigue haciendo
+   * falta: es su imagen fija y la que usan las tarjetas y las redes.
+   */
+  videoPortada?: Omit<VideoPostProps, "poster">;
   children: React.ReactNode;
 };
 
@@ -64,6 +69,7 @@ const PlantillaPost: React.FC<PlantillaPostProps> = ({
   autora,
   idComentarios,
   portadaConIA = false,
+  videoPortada,
   children,
 }) => {
   const cuerpoRef = useRef<HTMLDivElement>(null);
@@ -91,7 +97,15 @@ const PlantillaPost: React.FC<PlantillaPostProps> = ({
     <>
       <article className="post">
         <header className="post__cabecera">
-          {post && (
+          {videoPortada && (
+            <div
+              className="post__portada-video"
+              style={{ "--proporcion": post?.proporcion } as React.CSSProperties}
+            >
+              <VideoPost {...videoPortada} poster={post?.imagen} />
+            </div>
+          )}
+          {post && !videoPortada && (
             <figure className="post__portada" style={{ aspectRatio: post.proporcion }}>
               <OptimizedImage src={post.imagen} alt="" loading="eager" fetchPriority="high" />
               {portadaConIA && <figcaption className="fc-distintivo-ia">Imagen generada con IA</figcaption>}

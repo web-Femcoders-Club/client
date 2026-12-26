@@ -1,5 +1,15 @@
 [
   {
+    "ruta": "/noticias/impacto-social-mujeres-tecnologia-2026",
+    "titulo": "Impacto social en tecnología: nuestro 2026",
+    "descripcion": "Cerramos 2026 con cariño y gratitud por todo lo que hemos construido juntas. Revivid el año con nosotras y descubrid cómo sumar vuestra empresa en 2027. 💜",
+    "imagen": "/assets/noticias/impacto-social-mujeres-tecnologia-2026.jpg",
+    "proporcion": 1.9,
+    "fecha": "2026-12-26",
+    "seccion": "noticia",
+    "tema": "FemCoders Club"
+  },
+  {
     "ruta": "/noticias/cronica-demo-day-vonage-barcelona-2026",
     "titulo": "Así fue el Demo Day del piloto con Vonage",
     "descripcion": "Cuatro proyectos, una demo en directo, certificados y muchas risas: así fue la tarde con la que cerramos seis semanas de código y comunidad.",

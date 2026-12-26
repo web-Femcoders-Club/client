@@ -6,13 +6,16 @@
 import { CIFRAS_COMUNIDAD } from "../../data/cifrasComunidad";
 import { REDES_SOCIALES } from "../../data/redesSociales";
 
+/* La meta description de /eventos: la leen el Helmet y el prerender (scripts/spaRoutesMeta.ts). */
+export const DESCRIPCION_EVENTOS = `Charlas, talleres, encuentros y networking sobre tecnología, IA y desarrollo profesional, presenciales en Barcelona y online. ${CIFRAS_COMUNIDAD.eventos} eventos de FemCoders Club.`;
+
 export const PRESENTACION_EVENTOS = {
   antetitulo: "FemCoders Club",
   titulo: { texto: "Eventos para mujeres en", destacado: "tecnología" },
   lema: "Encuentros para aprender, conectar, compartir experiencias y crecer juntas.",
   parrafos: [
     "Organizamos eventos presenciales en Barcelona y sesiones online con profesionales del sector: charlas, talleres, encuentros y espacios de networking sobre tecnología, inteligencia artificial, desarrollo profesional, liderazgo y mucho más.",
-    `Llevamos más de ${CIFRAS_COMUNIDAD.eventos} eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.`,
+    `Llevamos ${CIFRAS_COMUNIDAD.eventos} eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.`,
   ],
   formatos: ["Charlas", "Talleres", "Encuentros", "Networking"],
   botones: {

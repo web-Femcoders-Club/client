@@ -11,8 +11,8 @@ FemCoders Club is a Spanish tech community and registered association founded on
 - Legal status: Registered association (Asociación)
 - Language: Spanish
 - Members: 1,600+
-- Events organized: 40+
-- Partner companies: 30+
+- Events organized: 44
+- Partner companies and organizations: 34
 - Focus areas: web development, JavaScript, CSS, HTML, React, artificial intelligence, open source, women in tech, diversity in technology
 
 ## Founders
@@ -106,7 +106,7 @@ Source: https://www.femcodersclub.com/femcoders-quienes-somos
 
 Queremos cerrar la brecha de género en el ámbito digital y que la tecnología sea un lugar donde cada mujer encuentre su sitio. Somos una comunidad de mujeres vinculadas al mundo de la tecnología que trabajamos para que más mujeres participen, crezcan y lideren en el sector. Creamos espacios donde compartir conocimiento, generar conexiones y abrir oportunidades reales para avanzar juntas.
 
-Asociación sin ánimo de lucro nacida en Barcelona en octubre de 2023 · más de 1.600 mujeres · más de 40 eventos · Premio STEM Ecosystem Professional Career 2026
+Asociación sin ánimo de lucro nacida en Barcelona en octubre de 2023 · más de 1.600 mujeres · 44 eventos · Premio STEM Ecosystem Professional Career 2026
 
 Video: Así es FemCoders Club. Quiénes somos y por qué existe FemCoders Club, la comunidad de mujeres en tecnología nacida en Barcelona, contado en menos de un minuto. https://www.youtube.com/watch?v=4k3q03neEA4
 
@@ -272,14 +272,11 @@ Source: https://www.femcodersclub.com/eventos
 
 Organizamos eventos presenciales en Barcelona y sesiones online con profesionales del sector: charlas, talleres, encuentros y espacios de networking sobre tecnología, inteligencia artificial, desarrollo profesional, liderazgo y mucho más.
 
-Llevamos más de 40 eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.
+Llevamos 44 eventos creando oportunidades para conectar y seguir creciendo, estés dando tus primeros pasos o lleves años formando parte del sector.
 
-### Upcoming events (1)
+### Upcoming events (0)
 
-- LIA: Mujeres, inteligencia artificial - Proyección especial y coloquio
-  Date: 2026-12-18
-  Summary: Descubre LIA, la nueva serie de 3Cat sobre inteligencia artificial, en un encuentro que conecta ficción, ciencia, tecnología y mujeres.
-  Tickets: https://www.eventbrite.es/e/entradas-lia-mujeres-inteligencia-artificial-proyeccion-especial-y-coloquio-2006255631601
+No upcoming events announced right now.
 
 ### Speakers
 
@@ -327,7 +324,11 @@ En nuestros eventos participan profesionales de distintos ámbitos del sector te
 - Rocío Cejudo, experta en accesibilidad y ciberseguridad, compartió valiosas estrategias para crear experiencias digitales más seguras e inclusivas en su charla.
 - Lorena Salvador abordó cómo diseñar webs y aplicaciones teniendo en cuenta la accesibilidad, destacando buenas prácticas para garantizar experiencias inclusivas para todos.
 
-### Past events (38, most recent first)
+### Past events (39, most recent first)
+
+- LIA: Mujeres, inteligencia artificial - Proyección especial y coloquio
+  Date: 2026-12-18
+  Summary: Descubre LIA, la nueva serie de 3Cat sobre inteligencia artificial, en un encuentro que conecta ficción, ciencia, tecnología y mujeres.
 
 - Demo Day: Construyendo con Vonage
   Date: 2026-12-11
@@ -537,9 +538,14 @@ Source: https://www.femcodersclub.com/ (section «Empresas que han confiado en n
 
 ## Blog posts
 
-Complete index of the 65 articles published on the FemCoders Club blog.
+Complete index of the 66 articles published on the FemCoders Club blog.
 
-### News (26)
+### News (27)
+
+- Impacto social en tecnología: nuestro 2026
+  URL: https://www.femcodersclub.com/noticias/impacto-social-mujeres-tecnologia-2026
+  Published: 2026-12-26
+  Summary: Cerramos 2026 con cariño y gratitud por todo lo que hemos construido juntas. Revivid el año con nosotras y descubrid cómo sumar vuestra empresa en 2027. 💜
 
 - Así fue el Demo Day del piloto con Vonage
   URL: https://www.femcodersclub.com/noticias/cronica-demo-day-vonage-barcelona-2026
