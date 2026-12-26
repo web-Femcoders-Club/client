@@ -194,6 +194,28 @@
   background: var(--color-lavanda-medio);
 }
 
+/* Cuando la portada es un vídeo (videoPortada): el mismo ancho, sin recortar. */
+.post__portada-video {
+  max-width: 880px;
+  margin: 0 auto 2rem;
+}
+
+/*
+ * La altura se reserva con la proporción de la imagen fija hasta que el vídeo
+ * trae la suya. En pantallas bajas (móvil en horizontal) se estrecha en vez de
+ * dejar bandas a los lados.
+ */
+.post__portada-video .post-video video {
+  width: min(100%, (100svh - var(--fem-header-height, 80px) - 1rem) * var(--proporcion, 1.778));
+  aspect-ratio: auto var(--proporcion, 1.778);
+  margin-inline: auto;
+  background: #000;
+}
+
+.post__portada-video figcaption {
+  color: var(--color-text-dark);
+}
+
 /* ---------- Cuerpo ---------- */
 
 .post__cuerpo {

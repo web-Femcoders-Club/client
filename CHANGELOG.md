@@ -5,6 +5,16 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Post de cierre de 2026: impacto social
+
+#### Añadido
+- **Noticia** `/noticias/impacto-social-mujeres-tecnologia-2026`: el año en
+  vídeo, el impacto social de la comunidad y cómo pueden colaborar las
+  empresas. Va la primera en el carrusel de la portada.
+- **Portada en vídeo** (`videoPortada` en `PlantillaPost`): un post puede abrir
+  con un vídeo en lugar de la imagen, con controles y sin reproducción
+  automática. La `og:image` hace de imagen fija.
+
 ### Premio STEM Ecosystem Professional Career
 
 #### Añadido
