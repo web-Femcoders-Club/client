@@ -53,7 +53,7 @@ const Lista: React.FC<{ copia?: boolean }> = ({ copia = false }) => (
 
 /*
  * «Empresas que han confiado en nosotras», en Inicio, entre Proyectos y
- * Contacto: la prueba de las «30+ empresas» de la portada. Todas por igual,
+ * Contacto: la prueba de la cifra de empresas de la portada. Todas por igual,
  * con su logo (o una foto) y su nombre. Los datos son los de
  * src/data/colaboradoras.ts, la misma lista que cuenta el panel; el HTML
  * servido la incluye para quien no ejecuta JavaScript (scripts/prerenderMeta).

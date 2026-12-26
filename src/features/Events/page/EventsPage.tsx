@@ -4,7 +4,7 @@ import { getPastEvents, getUpcomingEvents } from "../../../api/eventsApi";
 import SeccionPasados from "../components/SeccionPasados";
 import SeccionPonentes from "../components/SeccionPonentes";
 import SeccionProximos from "../components/SeccionProximos";
-import { PRESENTACION_EVENTOS } from "../contenido";
+import { DESCRIPCION_EVENTOS, PRESENTACION_EVENTOS } from "../contenido";
 import { leerFecha } from "../fecha";
 import "./../../Home/page/Home.css";
 
@@ -55,11 +55,11 @@ const EventsPage = () => {
           rastreadores que no ejecutan JavaScript.
         */}
         <title>Eventos para mujeres en tecnología | FemCoders Club</title>
-        <meta name="description" content="Charlas, talleres, encuentros y networking sobre tecnología, IA y desarrollo profesional, presenciales en Barcelona y online. Más de 40 eventos de FemCoders Club." />
+        <meta name="description" content={DESCRIPCION_EVENTOS} />
         <link rel="canonical" href="https://www.femcodersclub.com/eventos" />
 
         <meta property="og:title" content="Eventos para mujeres en tecnología | FemCoders Club" />
-        <meta property="og:description" content="Charlas, talleres, encuentros y networking sobre tecnología, IA y desarrollo profesional, presenciales en Barcelona y online. Más de 40 eventos de FemCoders Club." />
+        <meta property="og:description" content={DESCRIPCION_EVENTOS} />
         <meta property="og:url" content="https://www.femcodersclub.com/eventos" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.femcodersclub.com/og-eventos.jpg" />
@@ -69,7 +69,7 @@ const EventsPage = () => {
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Eventos para mujeres en tecnología | FemCoders Club" />
-        <meta name="twitter:description" content="Charlas, talleres, encuentros y networking sobre tecnología, IA y desarrollo profesional, presenciales en Barcelona y online. Más de 40 eventos de FemCoders Club." />
+        <meta name="twitter:description" content={DESCRIPCION_EVENTOS} />
         <meta name="twitter:image" content="https://www.femcodersclub.com/og-eventos.jpg" />
         <meta name="twitter:image:alt" content="Asistentes y organizadoras de un taller de FemCoders Club posan sonriendo en el Canòdrom de Barcelona" />
       </Helmet>
