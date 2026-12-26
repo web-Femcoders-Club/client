@@ -249,6 +249,9 @@ const ObjetivosSmart = lazy(
 const CvTech = lazy(
   () => import("../features/Blog/posts/ctrl-ella/CvTech")
 );
+const SalarioTech = lazy(
+  () => import("../features/Blog/posts/ctrl-ella/SalarioTech")
+);
 const TestingJavaScriptSinFrameworks = lazy(
   () =>
     import("../features/Blog/posts/recursos/js/TestingJavaScriptSinFrameworks")
@@ -1112,6 +1115,16 @@ const RouterComponent: React.FC = () => {
               <Layout>
                 <Suspense fallback={<Loader />}>
                   <CvTech />
+                </Suspense>
+              </Layout>
+            }
+          />
+          <Route
+            path="/ctrl-ella/como-negociar-salario-tecnologia"
+            element={
+              <Layout>
+                <Suspense fallback={<Loader />}>
+                  <SalarioTech />
                 </Suspense>
               </Layout>
             }
