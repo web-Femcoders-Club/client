@@ -122,7 +122,7 @@ export const ImagenPost: React.FC<ImagenPostProps> = ({ src, alt, pie, generadaC
   </figure>
 );
 
-type VideoPostProps = {
+export type VideoPostProps = {
   src: string;
   /** Versión vertical para móvil: el navegador la elige con `media`. */
   srcMovil?: string;

@@ -18,6 +18,7 @@ import { colaboradorasMarkdown } from "./contenidoColaboradoras";
 import { equipoMarkdown, obtenerEquipo } from "./contenidoEquipo";
 import { eventosMarkdown, obtenerEventos } from "./contenidoEventos";
 import { contactoMarkdown } from "./contenidoContacto";
+import { CIFRAS_COMUNIDAD, conMiles } from "../src/data/cifrasComunidad";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const LLMS_PATH = path.join(ROOT, "public", "llms.txt");
@@ -50,6 +51,20 @@ function ponerBloque(texto: string, inicio: string, fin: string, bloque: string,
   }
   if (antes && texto.includes(antes)) return texto.replace(antes, `${bloque}\n\n${antes}`);
   return `${texto.trimEnd()}\n\n${bloque}\n`;
+}
+
+/** Las cifras de «Facts», en la cabecera escrita a mano: solo cambia el valor de cada línea. */
+function ponerCifras(texto: string): string {
+  const cifras: Record<string, string> = {
+    Members: `${conMiles(CIFRAS_COMUNIDAD.mujeres, ",")}+`,
+    "Events organized": String(CIFRAS_COMUNIDAD.eventos),
+    "Partner companies and organizations": String(CIFRAS_COMUNIDAD.empresas),
+  };
+  return Object.entries(cifras).reduce((actual, [clave, valor]) => {
+    const linea = new RegExp(`^- ${clave}: .*$`, "m");
+    if (!linea.test(actual)) console.warn(`⚠️  llms.txt no tiene la línea «${clave}»`);
+    return actual.replace(linea, `- ${clave}: ${valor}`);
+  }, texto);
 }
 
 /** "2026-08-07T10:00:00Z" -> "2026-08-07". Vacío si no hay fecha. */
@@ -133,7 +148,7 @@ export async function generateLlmsTxt(): Promise<void> {
     ? ponerBloque(conEquipo, BEGIN_EVENTOS, END_EVENTOS, bloqueEventos, BEGIN_COLABORADORAS)
     : conEquipo;
 
-  const updated = ponerBloque(conEventos, BEGIN, END, section);
+  const updated = ponerCifras(ponerBloque(conEventos, BEGIN, END, section));
 
   await fs.writeFile(LLMS_PATH, updated, "utf-8");
   console.log(

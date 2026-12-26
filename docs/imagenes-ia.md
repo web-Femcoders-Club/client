@@ -28,6 +28,11 @@ Las **únicas** imágenes generadas con IA de la web son 6 portadas del blog:
 | /recursos/js/patrones-diseno-javascript | `patrones-diseno-javascript` |
 | /recursos/js/modulos-arquitectura-escalable | `modulos-arquitectura-escalable` |
 
+Además, el vídeo resumen de 2026 (`resumen-2026-femcoders-club.mp4`, en
+/noticias/impacto-social-mujeres-tecnologia-2026) contiene algunas imágenes
+creadas o retocadas con IA, como la foto del premio STEM. No hay una lista
+completa: se avisa en el pie del vídeo.
+
 Todo lo demás —imágenes de eventos, home, secciones y el resto de portadas del
 blog— está compuesto a mano en Canva, así que no lleva distintivo. Tampoco lo
 llevan las capturas de pantalla de esos mismos posts (DevTools, profiler,

@@ -27,9 +27,9 @@ import "./portada.css";
  */
 const { mujeres, eventos, empresas } = CIFRAS_COMUNIDAD;
 const CIFRAS_PORTADA = [
-  { valor: mujeres, rotulo: "Mujeres en STEM", frase: `Más de ${mujeres} mujeres en STEM`, Icono: Users },
-  { valor: eventos, rotulo: "Eventos realizados", frase: `Más de ${eventos} eventos realizados`, Icono: CalendarDays },
-  { valor: empresas, rotulo: "Empresas colaboradoras", frase: `Más de ${empresas} empresas colaboradoras`, Icono: Building2 },
+  { valor: mujeres, sufijo: "+", rotulo: "Mujeres en STEM", frase: `Más de ${mujeres} mujeres en STEM`, Icono: Users },
+  { valor: eventos, rotulo: "Eventos realizados", frase: `${eventos} eventos realizados`, Icono: CalendarDays },
+  { valor: empresas, rotulo: "Empresas y organizaciones", frase: `${empresas} empresas y organizaciones colaboradoras`, Icono: Building2 },
 ];
 
 interface Event {
@@ -388,6 +388,18 @@ const HomePage: React.FC = () => {
   };
   const newsData: NewsItem[] = [
     {
+      id: "37",
+      title: "Impacto social en tecnología: lo que hemos construido juntas en 2026",
+      description:
+        "Gracias por un año de aprendizaje, apoyo y proyectos compartidos. Compartimos nuestro 2026 en vídeo e ideas para sumar vuestra empresa. ¡Felices fiestas! 💜",
+      // Fotograma sin texto: el carrusel recorta y cortaría las letras.
+      image: "/assets/noticias/impacto-social-mujeres-tecnologia-2026-home.jpg",
+      imageAlt: "Dos asistentes ríen y aplauden durante un encuentro de FemCoders Club",
+      date: "26 Diciembre 2026",
+      category: "Noticias",
+      link: "/noticias/impacto-social-mujeres-tecnologia-2026",
+    },
+    {
       id: "36",
       title: "Demo Day: así cerramos nuestro primer programa piloto con Vonage",
       description:
@@ -433,6 +445,7 @@ const HomePage: React.FC = () => {
       category: "Ctrl+Ella",
       link: "/ctrl-ella/cv-tech-como-hacer-un-cv-para-tecnologia",
     },
+    // Fuera de las cinco visibles desde el 26 de diciembre.
     {
       id: "30",
       title: "¿Cómo convertir tus metas en un plan real para crecer en tecnología?",
@@ -979,11 +992,11 @@ const HomePage: React.FC = () => {
             </div>
 
             <ul className="portada__cifras">
-              {CIFRAS_PORTADA.map(({ valor, rotulo, frase, Icono }, i) => (
+              {CIFRAS_PORTADA.map(({ valor, sufijo, rotulo, frase, Icono }, i) => (
                 <li key={rotulo} className="portada__cifra">
                   <Icono className="portada__cifra-icono" aria-hidden="true" />
                   <div>
-                    <CifraAnimada valor={valor} sufijo="+" retraso={i * 350} />
+                    <CifraAnimada valor={valor} sufijo={sufijo} retraso={i * 350} />
                     <span className="portada__cifra-rotulo" aria-hidden="true">
                       {rotulo}
                     </span>

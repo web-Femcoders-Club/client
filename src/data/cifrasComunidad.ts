@@ -1,15 +1,28 @@
+import automaticas from "./cifrasAutomaticas.json";
+import { COLABORADORAS } from "./colaboradoras";
+
 /*
- * Cifras de la comunidad que muestra la web, en un solo sitio: la portada de
- * Inicio y «Nuestro impacto» de /equipo leen de aquí.
+ * Cifras de la comunidad que muestra la web, en un solo sitio. Las leen Inicio,
+ * /equipo, /eventos, «Quiénes somos», las metas y el JSON-LD del prerender y la
+ * cabecera de llms.txt: ninguna página lleva la suya escrita a mano.
  *
- * Se escriben a mano. La página «Comunidad real» del panel calcula las cifras
- * de la comunidad y más adelante saldrán de ahí.
+ * - `mujeres`: fija por decisión del equipo (26 de diciembre de 2026). No sale
+ *   del servidor; se cambia aquí.
+ * - `eventos`: los celebrados, también los que no se listan en /eventos. Los
+ *   escribe scripts/actualizarCifras.ts en cada build.
+ * - `empresas`: empresas y organizaciones, las que haya en colaboradoras.ts.
+ *
+ * Los posts no leen de aquí: cada uno guarda la cifra de su fecha.
  */
 export const CIFRAS_COMUNIDAD = {
   mujeres: 1600,
-  eventos: 40,
-  empresas: 30,
-} as const;
+  eventos: automaticas.eventos,
+  empresas: COLABORADORAS.length,
+};
+
+/** 1600 -> «1.600». `toLocaleString("es-ES")` no separa los números de cuatro cifras. */
+export const conMiles = (n: number, separador = "."): string =>
+  String(n).replace(/\B(?=(\d{3})+$)/g, separador);
 
 /*
  * Recursos abiertos para aprender. Comprobado el 5 de octubre de 2026:

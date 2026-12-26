@@ -5,6 +5,27 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [No publicado]
 
+### Cifras de la comunidad desde un solo sitio (#148)
+
+#### Cambiado
+- **Eventos y empresas, automáticos**: los eventos los da el servidor en cada
+  build (`scripts/actualizarCifras.ts`, `GET /events/api/total`) y las empresas
+  y organizaciones se cuentan en `colaboradoras.ts`. Salen como cifra exacta, sin
+  «más de». Si el servidor no responde, se conserva la última.
+- **Sin cifras a mano**: «Quiénes somos», las metas y el JSON-LD y la cabecera de
+  `llms.txt` leen ya de `src/data/cifrasComunidad.ts`, como Inicio, /equipo y
+  /eventos. La de mujeres sigue fija ahí.
+
+### Post de cierre de 2026: impacto social
+
+#### Añadido
+- **Noticia** `/noticias/impacto-social-mujeres-tecnologia-2026`: el año en
+  vídeo, el impacto social de la comunidad y cómo pueden colaborar las
+  empresas. Va la primera en el carrusel de la portada.
+- **Portada en vídeo** (`videoPortada` en `PlantillaPost`): un post puede abrir
+  con un vídeo en lugar de la imagen, con controles y sin reproducción
+  automática. La `og:image` hace de imagen fija.
+
 ### Premio STEM Ecosystem Professional Career
 
 #### Añadido

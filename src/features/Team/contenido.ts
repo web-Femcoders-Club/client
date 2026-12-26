@@ -130,8 +130,8 @@ export const IMPACTO = {
   parrafo: `Eventos, empresas que nos acompañan, recursos para aprender y proyectos con impacto social. Esto es lo que hemos construido juntas desde ${ANIO_FUNDACION}.`,
   cifras: [
     { numero: `${CIFRAS_COMUNIDAD.mujeres}+`, rotulo: "mujeres en STEM forman la comunidad" },
-    { numero: `${CIFRAS_COMUNIDAD.eventos}+`, rotulo: "eventos realizados" },
-    { numero: `${CIFRAS_COMUNIDAD.empresas}+`, rotulo: "empresas colaboradoras" },
+    { numero: `${CIFRAS_COMUNIDAD.eventos}`, rotulo: "eventos realizados" },
+    { numero: `${CIFRAS_COMUNIDAD.empresas}`, rotulo: "empresas y organizaciones colaboradoras" },
     { numero: `${RECURSOS_ABIERTOS.repositoriosGithub}`, rotulo: "proyectos en GitHub para practicar" },
     { numero: `${RECURSOS_ABIERTOS.articulosTecnicos}`, rotulo: "artículos técnicos en el blog" },
     { numero: `${ANIO_FUNDACION}`, rotulo: "nace la comunidad en Barcelona" },
