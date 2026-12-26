@@ -7,7 +7,7 @@
  * Sin React: lo importa también el build, que corre en Node. Cada párrafo es
  * una lista de fragmentos: texto, negrita o enlace interno.
  */
-
+import { CIFRAS_COMUNIDAD, conMiles } from "../../data/cifrasComunidad";
 
 export type Fragmento =
   string | { negrita: Fragmento[] } | { enlace: string; texto: string };
@@ -45,8 +45,8 @@ export const PRESENTACION = {
    */
   datos: [
     "Asociación sin ánimo de lucro nacida en Barcelona en octubre de 2023",
-    "más de 1.600 mujeres",
-    "más de 40 eventos",
+    `más de ${conMiles(CIFRAS_COMUNIDAD.mujeres)} mujeres`,
+    `${CIFRAS_COMUNIDAD.eventos} eventos`,
   ],
 };
 
