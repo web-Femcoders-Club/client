@@ -249,6 +249,9 @@ const ObjetivosSmart = lazy(
 const CvTech = lazy(
   () => import("../features/Blog/posts/ctrl-ella/CvTech")
 );
+const MarcaPersonal = lazy(
+  () => import("../features/Blog/posts/ctrl-ella/MarcaPersonal")
+);
 const TestingJavaScriptSinFrameworks = lazy(
   () =>
     import("../features/Blog/posts/recursos/js/TestingJavaScriptSinFrameworks")
@@ -1112,6 +1115,16 @@ const RouterComponent: React.FC = () => {
               <Layout>
                 <Suspense fallback={<Loader />}>
                   <CvTech />
+                </Suspense>
+              </Layout>
+            }
+          />
+          <Route
+            path="/ctrl-ella/marca-personal-tecnologia-linkedin-visibilidad"
+            element={
+              <Layout>
+                <Suspense fallback={<Loader />}>
+                  <MarcaPersonal />
                 </Suspense>
               </Layout>
             }
